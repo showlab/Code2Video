@@ -7,9 +7,6 @@
 <p align="center">
   <b>Code2Video: 以代码为中心的教学视频生成新范式</b>
 </p>
-<video src="assets/video.mp4" width="600" controls>
-  您的浏览器不支持 video 标签。
-</video>
 
 <p align="center">
   <a href="https://scholar.google.com.hk/citations?user=9lIMS-EAAAAJ&hl=zh-CN&oi=sra">Yanzhe Chen*</a>,
@@ -26,11 +23,38 @@
   <a href="https://x.com/KevinQHLin/status/1974199353695941114">💬 推特 (X)</a>
 </p>
 
+<p align="center">
+  <a href="https://showlab.github.io/Code2Video/#films">🎬 新影片</a> &nbsp; | &nbsp;
+  <a href="./awesome/README.md">✨ Awesome Code2Video 资源清单</a>
+</p>
+
+## 🎬 六部新影片，全部由代码画出
+
+我们从展示页中选了六个主题，各重新做成一部带英文旁白的短片。每部影片都是一个程序，每一帧都由它计算得出，所以图形、公式和时间点都是准确的，没有使用视频生成模型。**点击画面即可观看完整影片，带声音、章节和字幕。**
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#hanoi"><img src="assets/films/hanoi.webp" width="100%" alt="汉诺塔动态预览"></a><br><b><a href="https://showlab.github.io/Code2Video/#hanoi">汉诺塔 The Tower of Hanoi</a></b> · 2:57<br>看起来很难的谜题，里面藏着一个简单的谜题</td>
+    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#euler"><img src="assets/films/euler.webp" width="100%" alt="欧拉公式动态预览"></a><br><b><a href="https://showlab.github.io/Code2Video/#euler">欧拉公式 Euler’s Formula</a></b> · 2:45<br>为什么绕着圆走半圈会到达 −1</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#curves"><img src="assets/films/curves.webp" width="100%" alt="空间填充曲线动态预览"></a><br><b><a href="https://showlab.github.io/Code2Video/#curves">空间填充曲线 Space-filling Curves</a></b> · 2:42<br>一条线如何铺满整个正方形</td>
+    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#llm"><img src="assets/films/llm.webp" width="100%" alt="大语言模型动态预览"></a><br><b><a href="https://showlab.github.io/Code2Video/#llm">大语言模型 Large Language Models</a></b> · 2:47<br>从你的问题到下一个词，中间发生了什么</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#determinant"><img src="assets/films/determinant.webp" width="100%" alt="行列式动态预览"></a><br><b><a href="https://showlab.github.io/Code2Video/#determinant">行列式 The Determinant</a></b> · 2:25<br>矩阵把面积放大了多少倍</td>
+    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#fourier"><img src="assets/films/fourier.webp" width="100%" alt="纯傅里叶级数动态预览"></a><br><b><a href="https://showlab.github.io/Code2Video/#fourier">纯傅里叶级数 Pure Fourier Series</a></b> · 3:07<br>用旋转的圆画出任意图形</td>
+  </tr>
+</table>
+
+<sub>由 Claude Opus 5.6 于 2026 年 12 月编写 HTML Canvas 和 Three.js 代码制作，旁白使用开源语音模型 [Kokoro](https://github.com/hexgrad/kokoro)。这些影片独立于论文：没有使用论文的流程，也不属于论文的实验。</sub>
+
 
 
 ---
 
 ## 🔥 更新
+- [x] [2026.12.28] 发布[六部全部由代码画出的新影片](https://showlab.github.io/Code2Video/#films)，以及精选资源清单 [Awesome Code2Video](./awesome/README.md)，收录相关论文、评测和工具。
 - [x] [2025.10.11] 近期收到关于 [ICONFINDER](https://www.iconfinder.com/account/applications) 注册问题的反馈，在 [MMMC](https://huggingface.co/datasets/YanzheChen/MMMC/tree/main/assets) 数据集中更新了 Code2Video 自动收集的 icon，作为临时替代方案。
 - [x] [2025.10.6] 在 Huggingface 上更新了 [MMMC](https://huggingface.co/datasets/YanzheChen/MMMC) 数据集。
 - [x] [2025.10.3] 感谢 @_akhaliq 在 [推特](https://x.com/_akhaliq/status/1974189217304780863)上分享我们的工作！
@@ -40,6 +64,8 @@
 ---
 
 ### 目录
+- [🎬 六部新影片](#-六部新影片全部由代码画出)
+- [✨ Awesome Code2Video](./awesome/README.md)
 - [🌟 项目总览](#-项目总览)
 - [🚀 快速上手](#-快速上手)
   - [1. 环境配置](#1-环境配置)
@@ -49,7 +75,7 @@
 - [📊 评测 -- MMMC](#-评测----mmmc)
 - [🙏 致谢](#-致谢)
 - [📌 引用](#-引用)
-- 
+
 ---
 
 ## 🌟 项目总览

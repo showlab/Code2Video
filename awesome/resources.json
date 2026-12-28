@@ -1,0 +1,1380 @@
+{
+  "updated": "2026-12-28",
+  "sections": [
+    {
+      "name": "Papers",
+      "id": "papers",
+      "groups": [
+        {
+          "name": "Explainers and lessons",
+          "about": "Agents that teach by writing animation code, mostly in Manim.",
+          "items": [
+            {
+              "name": "TheoremExplainAgent",
+              "title": "Towards Video-based Multimodal Explanations for LLM Theorem Understanding",
+              "date": "2025-02",
+              "venue": "ACL 2025",
+              "desc": "A planner and a coder write long Manim videos that explain theorems. Comes with TheoremExplainBench.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2502.19400",
+                "code": "https://github.com/TIGER-AI-Lab/TheoremExplainAgent",
+                "site": "https://tiger-ai-lab.github.io/TheoremExplainAgent/"
+              }
+            },
+            {
+              "name": "Manimator",
+              "title": "Transforming Research Papers into Visual Explanations",
+              "date": "2025-07",
+              "venue": "arXiv",
+              "desc": "Turns a paper or a prompt into a scene description, then into Manim code.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2507.14306"
+              }
+            },
+            {
+              "name": "Code2Video",
+              "title": "A Code-centric Paradigm for Educational Video Generation",
+              "date": "2025-10",
+              "venue": "ICML 2026",
+              "desc": "Planner, Coder and Critic agents make teaching videos in Manim. Introduces the MMMC benchmark and TeachQuiz.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2510.01174",
+                "code": "https://github.com/showlab/Code2Video",
+                "site": "https://showlab.github.io/Code2Video/"
+              }
+            },
+            {
+              "name": "TeachMaster",
+              "title": "Generative Teaching via Code",
+              "date": "2025-12",
+              "venue": "ACL 2026",
+              "desc": "Teachers direct, agents carry out: a lecture outline becomes a planned, coded and checked video.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2601.04204",
+                "site": "https://www.teachmaster.cn/"
+              }
+            },
+            {
+              "name": "PhysicsSolutionAgent",
+              "title": "Towards Multimodal Explanations for Numerical Physics Problem Solving",
+              "date": "2026-01",
+              "venue": "arXiv",
+              "desc": "Solves numerical physics problems in Manim videos of up to six minutes.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2601.13453"
+              }
+            },
+            {
+              "name": "LASEV",
+              "title": "Beyond End-to-End Video Models: An LLM-Based Multi-Agent System for Educational Video Generation",
+              "date": "2026-02",
+              "venue": "KDD 2026",
+              "desc": "An orchestrator with solution, illustration and narration agents, built to make problem-solving videos at scale.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2602.11790",
+                "site": "https://robitsg.github.io/LASEV"
+              }
+            },
+            {
+              "name": "LLM2Manim",
+              "title": "Pedagogy-Aware AI Generation of STEM Animations",
+              "date": "2026-04",
+              "venue": "arXiv",
+              "desc": "A pipeline with a human in the loop that follows multimedia learning principles such as segmentation and signalling.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2604.05266"
+              }
+            },
+            {
+              "name": "ManimTrainer",
+              "title": "Training and Agentic Inference Strategies for LLM-based Manim Animation Generation",
+              "date": "2026-04",
+              "venue": "arXiv",
+              "desc": "Supervised fine-tuning plus GRPO on code and visual rewards, compared across 17 open models.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2604.18364"
+              }
+            },
+            {
+              "name": "ANVIL",
+              "title": "Analogies and Videos for Lecturers",
+              "date": "2026-04",
+              "venue": "arXiv",
+              "desc": "Finds an analogy for a computer science idea, turns it into a screenplay, then into Manim.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2605.16295"
+              }
+            },
+            {
+              "name": "ALGOGEN",
+              "title": "Tool-Generated Verifiable Traces for Reliable Algorithm Visualization",
+              "date": "2026-05",
+              "venue": "arXiv",
+              "desc": "Runs the algorithm first and animates its verified trace, so the picture cannot contradict the program.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2605.12159"
+              }
+            },
+            {
+              "name": "OmniManim",
+              "title": "See Before You Code: Learning Visual Priors and Spatial Grounding for Educational Animation Generation",
+              "date": "2026-05",
+              "venue": "arXiv",
+              "desc": "Plans the layout visually before coding, then repairs what the render shows to be wrong.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2605.15585"
+              }
+            },
+            {
+              "name": "ManimAgent",
+              "title": "Self-Evolving Multimodal Agents for Visual Education",
+              "date": "2026-06",
+              "venue": "EMNLP 2026",
+              "desc": "Remembers what worked and what failed from one animation to the next, with no weight updates.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2606.30296",
+                "site": "https://manimagent.github.io/"
+              }
+            },
+            {
+              "name": "SGA",
+              "title": "Plug&Play Geometric Verification for Educational Video Synthesis",
+              "date": "2026-07",
+              "venue": "arXiv",
+              "desc": "A plug-in check that partly executes the code, extracts a scene graph and finds geometric occlusions.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2607.18116"
+              }
+            },
+            {
+              "name": "PIVOT",
+              "title": "From Content Generation to Learning Support: Pedagogy-Guided Generative Video Tutors for STEM Learning",
+              "date": "2026-09",
+              "venue": "EMNLP 2026",
+              "desc": "A video tutor that plans by teaching principles, then tests the learner and addresses misconceptions.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2609.24083",
+                "code": "https://github.com/Chloe-mxxxxc/Pedagogy-Guided-Generative-Video-Tutors-for-STEM-Learning"
+              }
+            },
+            {
+              "name": "Reels-RSI",
+              "title": "Program-Level Self-Improvement for Code-Rendered Explainer Videos",
+              "date": "2026-10",
+              "venue": "arXiv",
+              "desc": "Logs every revision of an explainer and distils new rules from it, so the director improves without training.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2610.14495",
+                "code": "https://github.com/agentic-loops-x/Reels-RSI"
+              }
+            },
+            {
+              "name": "ManimCode",
+              "title": "Learning Visual Self-Correction for Educational Animation",
+              "date": "2026-11",
+              "venue": "arXiv",
+              "desc": "24,034 render-checked records of drafts, critiques and fixes, used to train one 4B model to correct itself.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2611.08294",
+                "site": "https://liang-zhengyang.github.io/manimcode"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Motion graphics and general video",
+          "about": "One agent, any kind of video: typography, data, promos, narrated explainers.",
+          "items": [
+            {
+              "name": "Keyframer",
+              "title": "Empowering Animation Design using Large Language Models",
+              "date": "2024-02",
+              "venue": "arXiv",
+              "desc": "A design tool that writes animation code from prompts and lets designers edit the result.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2402.06071"
+              }
+            },
+            {
+              "name": "LogoMotion",
+              "title": "Visually-Grounded Code Synthesis for Creating and Editing Animation",
+              "date": "2024-05",
+              "venue": "arXiv",
+              "desc": "Animates logos with code, then looks at the result and repairs it.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2405.07065"
+              }
+            },
+            {
+              "name": "MoVer",
+              "title": "Motion Verification for Motion Graphics Animations",
+              "date": "2025-02",
+              "venue": "SIGGRAPH 2025",
+              "desc": "A small logic language that checks whether an animation does what the prompt asked for.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2502.13372",
+                "site": "https://mover-dsl.github.io"
+              }
+            },
+            {
+              "name": "MG-Gen",
+              "title": "Single Image to Motion Graphics Generation",
+              "date": "2025-04",
+              "venue": "arXiv",
+              "desc": "Splits one image into HTML layers, writes an animation script for each and renders the result.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2504.02361",
+                "code": "https://github.com/CyberAgentAILab/MG-GEN"
+              }
+            },
+            {
+              "name": "CodeReel",
+              "title": "Accelerating Code-to-Video Agents with Exact Frame Reuse and Blocking-Aware Scheduling",
+              "date": "2026-11",
+              "venue": "arXiv",
+              "desc": "Measures where coding agents lose time when making films, then reuses frames that have not changed.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2611.22967"
+              }
+            },
+            {
+              "name": "VibeVideoAgent",
+              "title": "Closing the Perceptual Loop for Code-Driven Video Generation",
+              "date": "2026-11",
+              "venue": "arXiv",
+              "desc": "Lets a coding agent look at and listen to its drafts during production, without extra training.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2611.34237"
+              }
+            },
+            {
+              "name": "EcoVid",
+              "title": "Efficient Code to Video with a Token-Saving and Geometry-Aware Agent Harness",
+              "date": "2026-11",
+              "venue": "arXiv",
+              "desc": "Binds visuals to spoken sentences and checks layout geometry in code, which saves most of the tokens.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2611.40472",
+                "code": "https://github.com/yuriYanZeXuan/EcoVid"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Papers and slides to video",
+          "about": "From a document to a talk.",
+          "items": [
+            {
+              "name": "Preacher",
+              "title": "Paper-to-Video Agentic System",
+              "date": "2025-08",
+              "venue": "ICCV 2025",
+              "desc": "Turns a research paper into a structured video abstract.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2508.09632",
+                "code": "https://github.com/Gen-Verse/Paper2Video"
+              }
+            },
+            {
+              "name": "PresentAgent",
+              "title": "Multimodal Agent for Presentation Video Generation",
+              "date": "2025-07",
+              "venue": "EMNLP 2025 Demo",
+              "desc": "Turns long documents into narrated presentation videos.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2507.04036",
+                "code": "https://github.com/AIGeeksGroup/PresentAgent"
+              }
+            },
+            {
+              "name": "Paper2Video",
+              "title": "Automatic Video Generation from Scientific Papers",
+              "date": "2025-10",
+              "venue": "arXiv",
+              "desc": "Slides, subtitles, speech and a talking presenter from one paper, with a benchmark of 101 papers.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2510.05096",
+                "code": "https://github.com/showlab/Paper2Video",
+                "site": "https://showlab.github.io/Paper2Video/"
+              }
+            },
+            {
+              "name": "Code2LiveDeck",
+              "title": "Agentic Generation of Dynamic Presentations",
+              "date": "2026-12",
+              "venue": "arXiv",
+              "desc": "Generates live HTML decks with animation and interaction instead of a fixed video.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2612.11425",
+                "site": "https://ruize-ma.github.io/Code2LiveDeck/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Data videos",
+          "about": "Charts that move, with a story and a voice.",
+          "items": [
+            {
+              "name": "Data Player",
+              "title": "Automatic Generation of Data Videos with Narration-Animation Interplay",
+              "date": "2023-08",
+              "venue": "IEEE VIS 2023",
+              "desc": "Links narration to chart elements and times the animation to the words.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2308.04703"
+              }
+            },
+            {
+              "name": "DataReel",
+              "title": "Automated Data-Driven Video Story Generation with Animations",
+              "date": "2026-04",
+              "venue": "arXiv",
+              "desc": "A benchmark for data-driven video stories, with agents that plan, write and check the animation.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2604.25220"
+              }
+            },
+            {
+              "name": "DataMagic",
+              "title": "Authoring Data Videos through Declarative Multi-Agent Orchestration",
+              "date": "2026-09",
+              "venue": "IEEE VIS 2026",
+              "desc": "From a raw table to a narrated chart video through one declarative description.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2609.33403"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Vector animation",
+          "about": "SVG and Lottie, where the code is the picture.",
+          "items": [
+            {
+              "name": "Vector Prism",
+              "title": "Animating Vector Graphics by Stratifying Semantic Structure",
+              "date": "2025-12",
+              "venue": "arXiv",
+              "desc": "Recovers which shapes belong together in an SVG before animating it.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2512.14336",
+                "site": "https://yeolj00.github.io/personal-projects/vector-prism"
+              }
+            },
+            {
+              "name": "OmniLottie",
+              "title": "Generating Vector Animations via Parameterized Lottie Tokens",
+              "date": "2026-03",
+              "venue": "CVPR 2026",
+              "desc": "A Lottie tokenizer that lets a model write vector animations from text, images or video.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2603.02138",
+                "site": "https://openvglab.github.io/OmniLottie/"
+              }
+            },
+            {
+              "name": "LottieGPT",
+              "title": "Tokenizing Vector Animation for Autoregressive Generation",
+              "date": "2026-04",
+              "venue": "CVPR 2026",
+              "desc": "Generates editable Lottie animations token by token.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2604.11792",
+                "site": "https://lottiegpt.github.io/"
+              }
+            },
+            {
+              "name": "VAnim",
+              "title": "Rendering-Aware Sparse State Modeling for Structure-Preserving Vector Animation",
+              "date": "2026-05",
+              "venue": "ICML 2026",
+              "desc": "Text to SVG animation as sparse updates to a persistent SVG tree.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2605.01517",
+                "site": "https://yukinonooo.github.io/VAnimProject"
+              }
+            },
+            {
+              "name": "LiveSVG",
+              "title": "Zero-Shot SVG Animation via Video Generation",
+              "date": "2026-05",
+              "venue": "arXiv",
+              "desc": "Goes the other way: a video model supplies the motion and the SVG is fitted to it.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2605.30174",
+                "site": "https://matanlevy.com/LiveSVG/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "3D scenes and worlds as code",
+          "about": "Blender, Three.js and simulators driven by language models.",
+          "items": [
+            {
+              "name": "SceneCraft",
+              "title": "An LLM Agent for Synthesizing 3D Scene as Blender Code",
+              "date": "2024-03",
+              "venue": "arXiv",
+              "desc": "Plans a scene graph and writes Blender Python for scenes with up to a hundred assets.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2403.01248"
+              }
+            },
+            {
+              "name": "Scene Co-pilot",
+              "title": "Procedural Text to Video Generation with Human in the Loop",
+              "date": "2024-11",
+              "venue": "arXiv",
+              "desc": "Text to video through a procedural Blender scene that a person can still edit.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2411.18644",
+                "site": "https://abolfazl-sh.github.io/Scene_co-pilot_site/"
+              }
+            },
+            {
+              "name": "Kubrick",
+              "title": "Multimodal Agent Collaborations for Synthetic Video Generation",
+              "date": "2024-08",
+              "venue": "CVPR 2025 Workshop",
+              "desc": "Director, programmer and reviewer agents make synthetic video in Blender.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2408.10453"
+              }
+            },
+            {
+              "name": "FilmAgent",
+              "title": "A Multi-Agent Framework for End-to-End Film Automation in Virtual 3D Spaces",
+              "date": "2025-01",
+              "venue": "arXiv",
+              "desc": "A film crew of agents: script, staging, acting and camera in virtual 3D sets.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2501.12909",
+                "site": "https://filmagent.github.io/"
+              }
+            },
+            {
+              "name": "VIGA",
+              "title": "Vision-as-Inverse-Graphics Agent via Interleaved Multimodal Reasoning",
+              "date": "2026-01",
+              "venue": "arXiv",
+              "desc": "Rebuilds an image as an editable program in a code, render, inspect loop.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2601.11109",
+                "code": "https://github.com/Fugtemypt123/VIGA",
+                "site": "https://fugtemypt123.github.io/VIGA-website/"
+              }
+            },
+            {
+              "name": "Code2Worlds",
+              "title": "Empowering Coding LLMs for 4D World Generation",
+              "date": "2026-02",
+              "venue": "arXiv",
+              "desc": "Writes simulation code for 4D worlds and refines the motion with a visual critic.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2602.11757",
+                "code": "https://github.com/AIGeeksGroup/Code2Worlds",
+                "site": "https://aigeeksgroup.github.io/Code2Worlds"
+              }
+            },
+            {
+              "name": "SimWorlds",
+              "title": "A Multi-Agent System for Dynamic 3D Scene Creation",
+              "date": "2026-07",
+              "venue": "arXiv",
+              "desc": "Liquids, particles and rigid bodies in one Blender scene, written and checked by several agents.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2607.01766",
+                "site": "https://dynsimworlds.github.io"
+              }
+            },
+            {
+              "name": "MAVE",
+              "title": "Reconstructing Editable 3D Blockouts from Film Shots",
+              "date": "2026-11",
+              "venue": "arXiv",
+              "desc": "Turns film shots back into editable 3D blockouts.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2611.22464",
+                "code": "https://github.com/yfChang-cv/MAVE",
+                "site": "https://yfchang-cv.github.io/MAVE/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Code that guides a video model",
+          "about": "Code fixes layout, physics and cameras. A diffusion model adds the realism.",
+          "items": [
+            {
+              "name": "GPT4Motion",
+              "title": "Scripting Physical Motions in Text-to-Video Generation via Blender-Oriented GPT Planning",
+              "date": "2023-11",
+              "venue": "arXiv",
+              "desc": "An early example: GPT writes Blender scripts whose motion guides a text-to-image model.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2311.12631"
+              }
+            },
+            {
+              "name": "VideoCoCo",
+              "title": "Code-as-CoT for Physically-Consistent Video Generation via an Agentic Dual-Engine System",
+              "date": "2026-07",
+              "venue": "arXiv",
+              "desc": "Blender code as a chain of thought: simulate a draft first, then make it photorealistic.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2607.27380",
+                "code": "https://github.com/micky-li-hd/VideoCoCo"
+              }
+            },
+            {
+              "name": "Video-Coder",
+              "title": "Reinforcing Agentic Coding for Video Generation",
+              "date": "2026-11",
+              "venue": "arXiv",
+              "desc": "Trains an agent to write a 3D draft video that steers the final generator.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2611.09894",
+                "code": "https://github.com/CYWang735/Video-Coder",
+                "site": "https://cywang735.github.io/Video-Coder/"
+              }
+            },
+            {
+              "name": "PhysOPSD",
+              "title": "Code as Privilege for Physically Plausible Video Generation",
+              "date": "2026-11",
+              "venue": "arXiv",
+              "desc": "Uses simulation code as privileged context when training a video model on physics.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2611.12411",
+                "site": "https://haroldchen19.github.io/PhysOPSD-site/"
+              }
+            },
+            {
+              "name": "Coda-DaVinci",
+              "title": "Reimagining Video Generation with Code2Video",
+              "date": "2026-11",
+              "venue": "arXiv",
+              "desc": "Controlled experiments on how detailed a 3D draft should be, and how to prompt with it.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2611.26595",
+                "site": "https://coda-davinci.github.io/"
+              }
+            },
+            {
+              "name": "VideoRSI",
+              "title": "Verifiable Self-Improvement for Code-to-Video Generation",
+              "date": "2026-11",
+              "venue": "arXiv",
+              "desc": "Checks objects and cameras inside the program, then improves itself on what passes.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2611.38151",
+                "site": "https://steller-chen.github.io/VideoRSI/"
+              }
+            },
+            {
+              "name": "CineCoder",
+              "title": "Training Visual Coding Agents via Agentic RL for Consistent Multi-Shot Video Generation",
+              "date": "2026-11",
+              "venue": "arXiv",
+              "desc": "Keeps scenes, objects and characters in code so they stay the same across shots.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2611.39699"
+              }
+            },
+            {
+              "name": "WorldMax",
+              "title": "Agentic Long Video Generation from a Code World",
+              "date": "2026-12",
+              "venue": "arXiv",
+              "desc": "Long videos whose shots all come from one persistent code world.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2612.25832",
+                "code": "https://github.com/jankinf/WorldMax"
+              }
+            },
+            {
+              "name": "World2Code",
+              "title": "Rethinking the Role of Video Diffusion in Code World Models",
+              "date": "2026-12",
+              "venue": "arXiv",
+              "desc": "Recovers an executable world from a video, then lets code hold the state and video add events.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2612.41084",
+                "site": "https://kevinwang363.github.io/World2Code/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Code as a description of video",
+          "about": "What programs can say about motion that captions cannot.",
+          "items": [
+            {
+              "name": "ProgGen",
+              "title": "Programmatic Video Prediction Using Large Language Models",
+              "date": "2025-05",
+              "venue": "arXiv",
+              "desc": "Predicts the next frames of a video by writing a program for its dynamics.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2505.14948"
+              }
+            },
+            {
+              "name": "MoReGen",
+              "title": "Multi-Agent Motion-Reasoning Engine for Code-based Text-to-Video Synthesis",
+              "date": "2025-12",
+              "venue": "arXiv",
+              "desc": "Physics simulators and renderers called from code, for videos that obey Newton.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2512.04221"
+              }
+            },
+            {
+              "name": "VisPhyWorld",
+              "title": "Probing Physical Reasoning via Code-Driven Video Reconstruction",
+              "date": "2026-02",
+              "venue": "TMLR 2026",
+              "desc": "Tests physical reasoning by asking models to rebuild a video as simulator code.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2602.13294",
+                "code": "https://github.com/TIGER-AI-Lab/VisPhyWorld",
+                "site": "https://tiger-ai-lab.github.io/VisPhyWorld/"
+              }
+            },
+            {
+              "name": "MPMWorlds",
+              "title": "Material-Point-Method Simulations for Inferring and Extrapolating Physical Dynamics",
+              "date": "2026-06",
+              "venue": "arXiv",
+              "desc": "Compares code generation with video diffusion on material simulations, and where each one fails.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2606.01538",
+                "site": "https://zzigak.github.io/mpmworlds/"
+              }
+            },
+            {
+              "name": "CodeCap-Bench",
+              "title": "Can Code Serve as a Good Video Caption?",
+              "date": "2026-10",
+              "venue": "arXiv",
+              "desc": "Asks whether a program can be a better caption than a sentence.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2610.37341"
+              }
+            },
+            {
+              "name": "Code-as-VAE",
+              "title": "Executable Program Latents for Video Reconstruction",
+              "date": "2026-12",
+              "venue": "arXiv",
+              "desc": "Encodes real videos as programs that a fixed interpreter plays back.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2612.22347"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Surveys and analysis",
+          "items": [
+            {
+              "name": "Video Generation Meets Agent Harness",
+              "title": "Agentic Video Generation, Agentic World Modeling and Recursive Self-Improvement",
+              "date": "2026-10",
+              "venue": "arXiv",
+              "desc": "A report on agentic video generation, world models and self-improvement.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2610.40191",
+                "site": "https://agentic-videogen.github.io/",
+                "code": "https://github.com/agentic-videogen/awesome-agentic-videogen"
+              }
+            },
+            {
+              "name": "The Evidence Is Not in the Pixels",
+              "title": "Code-Rendered AI Video and the Limits of Artifact-Based Detection and Labeling",
+              "date": "2026-11",
+              "venue": "arXiv",
+              "desc": "Shows that code-rendered video carries no generator trace, and what that means for detection and labelling.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2612.32296",
+                "code": "https://github.com/boryzoo/code-rendered-video-evidence"
+              }
+            },
+            {
+              "name": "Video Models as Generative Renderers",
+              "title": "Foundations, Interfaces, Systems, and Beyond",
+              "date": "2026-12",
+              "venue": "arXiv",
+              "desc": "An 82-page survey of systems that decide the content upstream and let a video model render it.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2612.02428",
+                "site": "https://genrender-hub.github.io/",
+                "code": "https://github.com/GenRender-Hub/Awesome-Generative-Renderers"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Benchmarks",
+      "id": "benchmarks",
+      "groups": [
+        {
+          "name": "Making a video from a brief",
+          "items": [
+            {
+              "name": "MMMC",
+              "date": "2025-10",
+              "venue": "Code2Video",
+              "desc": "117 teaching topics inspired by 3Blue1Brown, scored on knowledge transfer, aesthetics and efficiency.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2510.01174",
+                "data": "https://huggingface.co/datasets/YanzheChen/MMMC"
+              }
+            },
+            {
+              "name": "ManiBench",
+              "title": "A Benchmark for Testing Visual-Logic Drift and Syntactic Hallucinations in Manim Code Generation",
+              "date": "2026-02",
+              "venue": "arXiv",
+              "desc": "Tests for invented Manim APIs and for pictures that drift from the intended mathematics.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2603.13251",
+                "code": "https://github.com/nabin2004/ManiBench",
+                "data": "https://huggingface.co/datasets/nabin2004/ManiBench"
+              }
+            },
+            {
+              "name": "HeyGen Code2Video Benchmark",
+              "date": "2026-09",
+              "venue": "HeyGen Research",
+              "desc": "Ranks models on motion design with a judge trained on human side-by-side votes.",
+              "links": {
+                "site": "https://www.heygen.com/research/introducing-code2video-benchmark"
+              }
+            },
+            {
+              "name": "PRISM",
+              "title": "A Benchmark for Programmatic Spatial-Temporal Reasoning",
+              "date": "2026-05",
+              "venue": "arXiv",
+              "desc": "10,372 instruction and code pairs in English and Chinese, scored for execution, layout and motion.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2605.19382",
+                "code": "https://github.com/positionprivacy/PRISM"
+              }
+            },
+            {
+              "name": "Code2Video-Compass",
+              "title": "A Comprehensive Benchmark for General-Purpose Code-Based Video Generation across T2V, I2V, and V2V",
+              "date": "2026-10",
+              "venue": "arXiv",
+              "desc": "2,104 tasks from text, images and video in 10 categories.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2610.28416",
+                "site": "https://code2video-compass.github.io/"
+              }
+            },
+            {
+              "name": "VibeVideoBench",
+              "title": "Evaluating Multimodal Agents on Code-Driven Video Generation",
+              "date": "2026-10",
+              "venue": "arXiv",
+              "desc": "239 full briefs in English and Chinese. The agent has one hour to deliver a finished video with sound.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2610.35864",
+                "site": "https://vibevideobench.github.io/"
+              }
+            },
+            {
+              "name": "FrontierVideo",
+              "title": "Benchmarking Coding Agents for Professional Video Production",
+              "date": "2026-11",
+              "venue": "arXiv",
+              "desc": "100 professional production tasks, checked against the objects inside the submitted project.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2611.39988",
+                "code": "https://github.com/FrontierVideo/FrontierVideo",
+                "site": "https://frontiervideo.github.io/"
+              }
+            },
+            {
+              "name": "FrontierAnimation",
+              "title": "Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks",
+              "date": "2026-12",
+              "venue": "arXiv",
+              "desc": "115 hard 2D and 3D animation tasks on four rendering stacks, judged on 1,437 yes-or-no criteria.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2612.33372"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Rebuilding and editing",
+          "items": [
+            {
+              "name": "Animation2Code",
+              "title": "Evaluating Temporal Visual Reasoning in Video-to-Code Generation",
+              "date": "2026-06",
+              "venue": "arXiv",
+              "desc": "Rebuild 1,069 web animations as code from video alone.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2606.28593",
+                "site": "https://anya-ji.github.io/animation2code-website"
+              }
+            },
+            {
+              "name": "AnimWeb-Bench",
+              "title": "Benchmarking Animated Webpage Code Generation from Videos",
+              "date": "2026-11",
+              "venue": "arXiv",
+              "desc": "Rebuild complete animated web pages from a recording.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2611.09769",
+                "site": "https://starry1001.github.io/AnimWeb-Bench-website/"
+              }
+            },
+            {
+              "name": "MotionGraphicsBench",
+              "title": "Evaluating Motion Graphics Generation with Programmatic Verification",
+              "date": "2026-11",
+              "venue": "arXiv",
+              "desc": "100 expert-written requests to animate a still SVG, checked by program.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2611.10592",
+                "site": "https://motion-graphics-bench.github.io/"
+              }
+            },
+            {
+              "name": "ReelCodeBench",
+              "title": "Can Frontier LLMs Edit What They Rebuild?",
+              "date": "2026-11",
+              "venue": "arXiv",
+              "desc": "Rebuild a motion graphic as code, then edit your own program on request.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2611.36565",
+                "site": "https://mrakas.github.io/reelcode"
+              }
+            },
+            {
+              "name": "AVCodeEdit",
+              "title": "Benchmarking Coding Agents on Audio-Video Editing",
+              "date": "2026-11",
+              "venue": "arXiv",
+              "desc": "Editing sound and picture together through code.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2611.41298",
+                "site": "https://avcodeedit.github.io"
+              }
+            }
+          ]
+        },
+        {
+          "name": "3D and previsualisation",
+          "items": [
+            {
+              "name": "BlenderGym",
+              "title": "Benchmarking Foundational Model Systems for Graphics Editing",
+              "date": "2025-04",
+              "venue": "CVPR 2025",
+              "desc": "Edit a Blender scene with Python until it matches a target.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2504.01786"
+              }
+            },
+            {
+              "name": "PROWBench",
+              "title": "Do Video Models Render What the Program Specifies?",
+              "date": "2026-10",
+              "venue": "arXiv",
+              "desc": "Checks whether video models draw the events that a program specifies.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2610.02205",
+                "site": "https://alaya-lab.github.io/PROWBench"
+              }
+            },
+            {
+              "name": "WorldDraft",
+              "title": "If Code Builds the World, Can Video Models Just Render It?",
+              "date": "2026-11",
+              "venue": "arXiv",
+              "desc": "432 paired tests of video models as renderers of code-built worlds.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2611.16217",
+                "site": "https://haroldchen19.github.io/WorldDraft-site/"
+              }
+            },
+            {
+              "name": "VibePrevisBench",
+              "title": "Evaluating Agentic Coding for 4D Scene Generation in Blender",
+              "date": "2026-11",
+              "venue": "arXiv",
+              "desc": "242 briefs to turn into complete, moving Blender scenes with several shots.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2611.15789",
+                "site": "https://vibeprevisbench.github.io/"
+              }
+            },
+            {
+              "name": "PrevisWorld",
+              "title": "Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+              "date": "2026-12",
+              "venue": "arXiv",
+              "desc": "205 tasks that separate the skill of the coding agent from that of the video model behind it.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2612.02018",
+                "code": "https://github.com/PrevisWorld/PrevisWorld",
+                "site": "https://previsworld.github.io/"
+              }
+            },
+            {
+              "name": "VS-Code Bench",
+              "title": "Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+              "date": "2026-12",
+              "venue": "arXiv",
+              "desc": "Coding agents as general visual problem solvers, for images as well as video.",
+              "links": {
+                "paper": "https://arxiv.org/abs/2612.34255",
+                "code": "https://github.com/Zed-deZ/VS-Code-Bench"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Engines",
+      "id": "engines",
+      "groups": [
+        {
+          "name": "Mathematics and explainers",
+          "items": [
+            {
+              "name": "Manim Community",
+              "desc": "The community edition of 3Blue1Brown's engine. The usual choice for generated lessons.",
+              "links": {
+                "code": "https://github.com/ManimCommunity/manim",
+                "site": "https://www.manim.community"
+              }
+            },
+            {
+              "name": "ManimGL",
+              "desc": "Grant Sanderson's own version, with a fast OpenGL preview.",
+              "links": {
+                "code": "https://github.com/3b1b/manim"
+              }
+            },
+            {
+              "name": "Motion Canvas",
+              "desc": "Explainers in TypeScript, written as generator functions, with a live editor.",
+              "links": {
+                "code": "https://github.com/motion-canvas/motion-canvas",
+                "site": "https://motion-canvas.io"
+              }
+            },
+            {
+              "name": "Makie",
+              "desc": "Interactive and animated scientific figures in Julia.",
+              "links": {
+                "code": "https://github.com/MakieOrg/Makie.jl",
+                "site": "https://docs.makie.org/stable"
+              }
+            },
+            {
+              "name": "Javis.jl",
+              "desc": "Animated drawings in Julia.",
+              "links": {
+                "code": "https://github.com/JuliaAnimators/Javis.jl",
+                "site": "https://juliaanimators.github.io/Javis.jl/stable/"
+              }
+            },
+            {
+              "name": "Reanimate",
+              "desc": "Declarative SVG animation in Haskell.",
+              "links": {
+                "code": "https://github.com/reanimate/reanimate",
+                "site": "https://reanimate.github.io"
+              }
+            },
+            {
+              "name": "Penrose",
+              "desc": "Write mathematical notation, get a laid-out diagram.",
+              "links": {
+                "code": "https://github.com/penrose/penrose",
+                "site": "https://penrose.cs.cmu.edu"
+              }
+            },
+            {
+              "name": "Mafs",
+              "desc": "React components for interactive mathematics.",
+              "links": {
+                "code": "https://github.com/stevenpetryk/mafs",
+                "site": "https://mafs.dev"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Web pages to video files",
+          "items": [
+            {
+              "name": "Remotion",
+              "desc": "Videos as React components. Mature, with its own licence for companies.",
+              "links": {
+                "code": "https://github.com/remotion-dev/remotion",
+                "site": "https://www.remotion.dev"
+              }
+            },
+            {
+              "name": "HyperFrames",
+              "desc": "Write HTML, render video. Designed for coding agents.",
+              "links": {
+                "code": "https://github.com/heygen-com/hyperframes",
+                "site": "https://hyperframes.studio"
+              }
+            },
+            {
+              "name": "Revideo",
+              "desc": "A fork of Motion Canvas made for rendering without a window.",
+              "links": {
+                "code": "https://github.com/midrender/revideo",
+                "site": "https://midrender.com/revideo"
+              }
+            },
+            {
+              "name": "Diffusion Studio Core",
+              "desc": "A compositing engine that runs in the browser on WebCodecs.",
+              "links": {
+                "code": "https://github.com/diffusionstudio/core",
+                "site": "https://www.diffusion.studio/core-rendering-engine"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Drawing and motion libraries",
+          "items": [
+            {
+              "name": "Three.js",
+              "desc": "3D for the web. Drew the 3D scenes in our six films.",
+              "links": {
+                "code": "https://github.com/mrdoob/three.js",
+                "site": "https://threejs.org"
+              }
+            },
+            {
+              "name": "GSAP",
+              "desc": "Timelines and easing for anything JavaScript can reach.",
+              "links": {
+                "code": "https://github.com/greensock/GSAP",
+                "site": "https://gsap.com"
+              }
+            },
+            {
+              "name": "Anime.js",
+              "desc": "A light animation engine for the web.",
+              "links": {
+                "code": "https://github.com/juliangarnier/anime",
+                "site": "https://animejs.com"
+              }
+            },
+            {
+              "name": "D3",
+              "desc": "The foundation of moving data graphics.",
+              "links": {
+                "code": "https://github.com/d3/d3",
+                "site": "https://d3js.org"
+              }
+            },
+            {
+              "name": "p5.js",
+              "desc": "Creative coding with a gentle start.",
+              "links": {
+                "code": "https://github.com/processing/p5.js",
+                "site": "https://p5js.org"
+              }
+            },
+            {
+              "name": "PixiJS",
+              "desc": "Fast 2D on WebGL and WebGPU.",
+              "links": {
+                "code": "https://github.com/pixijs/pixijs",
+                "site": "https://pixijs.com"
+              }
+            },
+            {
+              "name": "Theatre.js",
+              "desc": "A motion editor on top of code.",
+              "links": {
+                "code": "https://github.com/theatre-js/theatre",
+                "site": "https://www.theatrejs.com"
+              }
+            },
+            {
+              "name": "Lottie",
+              "desc": "Plays After Effects animations from JSON.",
+              "links": {
+                "code": "https://github.com/airbnb/lottie-web",
+                "site": "https://lottie.airbnb.tech/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "3D, editing and encoding",
+          "items": [
+            {
+              "name": "Blender",
+              "desc": "A complete 3D studio with a Python interface to all of it.",
+              "links": {
+                "code": "https://github.com/blender/blender",
+                "site": "https://www.blender.org"
+              }
+            },
+            {
+              "name": "MoviePy",
+              "desc": "Cut, join and composite video in Python.",
+              "links": {
+                "code": "https://github.com/Zulko/moviepy",
+                "site": "https://zulko.github.io/moviepy/"
+              }
+            },
+            {
+              "name": "FFmpeg",
+              "desc": "The last step of nearly every pipeline on this page.",
+              "links": {
+                "code": "https://github.com/FFmpeg/FFmpeg",
+                "site": "https://ffmpeg.org"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Agents and skills",
+      "id": "agents",
+      "groups": [
+        {
+          "name": "Ready to use with a coding agent",
+          "items": [
+            {
+              "name": "Remotion skills",
+              "desc": "Official agent skills for writing good Remotion code.",
+              "links": {
+                "code": "https://github.com/remotion-dev/skills"
+              }
+            },
+            {
+              "name": "Manim skill",
+              "desc": "Best practices for Manim Community and ManimGL, packaged as agent skills.",
+              "links": {
+                "code": "https://github.com/adithya-s-k/manim_skill",
+                "site": "https://www.skills.sh/adithya-s-k/manim_skill"
+              }
+            },
+            {
+              "name": "Manim MCP server",
+              "desc": "Runs Manim code from any MCP client and returns the video.",
+              "links": {
+                "code": "https://github.com/abhiemj/manim-mcp-server"
+              }
+            },
+            {
+              "name": "MCP for Blender",
+              "desc": "Lets a language model control Blender. A community plugin.",
+              "links": {
+                "code": "https://github.com/ahujasid/mcp-for-blender",
+                "site": "https://www.mcp-for-blender.com/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Complete systems and open models",
+          "items": [
+            {
+              "name": "SenseNova 6.8 Code2Video",
+              "desc": "An open 27B model that writes and renders short videos. Weights and trajectories are public.",
+              "links": {
+                "code": "https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video",
+                "site": "https://huggingface.co/sensenova/SenseNova-6.8-Code2Video"
+              }
+            },
+            {
+              "name": "OpenMotion",
+              "desc": "An open studio that turns a reference video into editable HTML motion graphics.",
+              "links": {
+                "code": "https://github.com/nexu-io/openmotion",
+                "site": "https://open-design.ai/motion/"
+              }
+            },
+            {
+              "name": "Generative Manim",
+              "desc": "Prompt to Manim video, with an API.",
+              "links": {
+                "code": "https://github.com/marcelo-earth/generative-manim",
+                "site": "https://animo.video/"
+              }
+            },
+            {
+              "name": "Math-To-Manim",
+              "desc": "Text and images to mathematics and physics animations with study notes.",
+              "links": {
+                "code": "https://github.com/HarleyCoops/Math-To-Manim"
+              }
+            },
+            {
+              "name": "OpenMontage",
+              "desc": "Agents for a whole production: script, animation, voice and edit.",
+              "links": {
+                "code": "https://github.com/OpenMontageInc/OpenMontage",
+                "site": "https://openmontage.video/"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Voice and type",
+      "id": "voice",
+      "groups": [
+        {
+          "name": "Narration and formulas",
+          "items": [
+            {
+              "name": "Kokoro",
+              "desc": "A small open voice model with word timings. The narrator of our six films.",
+              "links": {
+                "code": "https://github.com/hexgrad/kokoro",
+                "site": "https://huggingface.co/hexgrad/Kokoro-82M"
+              }
+            },
+            {
+              "name": "edge-tts",
+              "desc": "Microsoft Edge voices from Python, with subtitles.",
+              "links": {
+                "code": "https://github.com/rany2/edge-tts"
+              }
+            },
+            {
+              "name": "Manim Voiceover",
+              "desc": "Keeps narration and Manim animation in step.",
+              "links": {
+                "code": "https://github.com/ManimCommunity/manim-voiceover",
+                "site": "https://voiceover.manim.community/en/stable"
+              }
+            },
+            {
+              "name": "MathJax",
+              "desc": "Beautiful formulas in the browser.",
+              "links": {
+                "code": "https://github.com/mathjax/MathJax",
+                "site": "https://www.mathjax.org/"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Learn and look",
+      "id": "learn",
+      "groups": [
+        {
+          "name": "Study the best",
+          "items": [
+            {
+              "name": "3Blue1Brown",
+              "desc": "The lessons that set the standard for this field.",
+              "links": {
+                "site": "https://www.3blue1brown.com/"
+              }
+            },
+            {
+              "name": "Code behind 3Blue1Brown",
+              "desc": "The scenes of the videos themselves.",
+              "links": {
+                "code": "https://github.com/3b1b/videos"
+              }
+            },
+            {
+              "name": "Awesome Manim",
+              "desc": "People who make videos with Manim.",
+              "links": {
+                "code": "https://github.com/ManimCommunity/awesome-manim",
+                "site": "https://www.manim.community/awesome/"
+              }
+            },
+            {
+              "name": "Explorable Explanations",
+              "desc": "Things to learn by playing with them.",
+              "links": {
+                "site": "https://explorabl.es/"
+              }
+            },
+            {
+              "name": "Red Blob Games",
+              "desc": "Interactive guides to algorithms, a model of clear pictures.",
+              "links": {
+                "site": "https://www.redblobgames.com/"
+              }
+            },
+            {
+              "name": "The Book of Shaders",
+              "desc": "Drawing with mathematics, one pixel at a time.",
+              "links": {
+                "site": "https://thebookofshaders.com/"
+              }
+            },
+            {
+              "name": "The Nature of Code",
+              "desc": "Simulating natural motion in p5.js.",
+              "links": {
+                "site": "https://natureofcode.com/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Other lists, with more papers",
+          "items": [
+            {
+              "name": "Awesome-Code2Video",
+              "desc": "The companion of a survey on paradigms, agents, systems and evaluation. Close to 300 papers.",
+              "links": {
+                "code": "https://github.com/jqtangust/Awesome-Code2Video"
+              }
+            },
+            {
+              "name": "Awesome-Code2Generation",
+              "desc": "Code to image, video and audio.",
+              "links": {
+                "code": "https://github.com/boyuh/Awesome-Code2Generation"
+              }
+            },
+            {
+              "name": "awesome-code2video by zsyverse",
+              "desc": "Papers, benchmarks, models and tools.",
+              "links": {
+                "code": "https://github.com/zsyverse/awesome-code2video"
+              }
+            },
+            {
+              "name": "awesome-code2video by cheercheung",
+              "desc": "A gallery of finished films made with code.",
+              "links": {
+                "code": "https://github.com/cheercheung/awesome-code2video"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

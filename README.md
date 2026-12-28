@@ -10,14 +10,6 @@
 <br>
 以代码为中心的教学视频生成新范式
 </p>
-<video src="assets/video.mp4" width="600" controls>
-  Your browser does not support the video tag.
-</video>
-
-
-
-
-
 
 <p align="center">
   <a href="https://chenyanzhe.page/">Yanzhe Chen*</a>,
@@ -34,6 +26,36 @@
   <a href="https://showlab.github.io/Code2Video/">🌐 Project Website</a> &nbsp; | &nbsp;
   <a href="https://x.com/KevinQHLin/status/1974199353695941114">💬 X (Twitter)</a>
 </p>
+
+<p align="center">
+  <a href="https://showlab.github.io/Code2Video/#films">🎬 New Films</a> &nbsp; | &nbsp;
+  <a href="./awesome/README.md">✨ Awesome Code2Video</a>
+</p>
+
+## 🎬 Six New Films, Drawn Entirely in Code
+
+Six topics from our showcase, each told again as a short narrated film. Every film is a program that computes every frame, so shapes, formulas and timing are exact. No video model is used. **Click a picture to watch it with sound, chapters and captions.**
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#hanoi"><img src="assets/films/hanoi.webp" width="100%" alt="Animated preview of The Tower of Hanoi"></a><br><b><a href="https://showlab.github.io/Code2Video/#hanoi">The Tower of Hanoi</a></b> · 2:57<br>How a hard puzzle hides an easy one</td>
+    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#euler"><img src="assets/films/euler.webp" width="100%" alt="Animated preview of Euler’s Formula"></a><br><b><a href="https://showlab.github.io/Code2Video/#euler">Euler’s Formula</a></b> · 2:45<br>Why walking in a circle leads to −1</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#curves"><img src="assets/films/curves.webp" width="100%" alt="Animated preview of Space-filling Curves"></a><br><b><a href="https://showlab.github.io/Code2Video/#curves">Space-filling Curves</a></b> · 2:42<br>How a line can cover a square</td>
+    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#llm"><img src="assets/films/llm.webp" width="100%" alt="Animated preview of Large Language Models"></a><br><b><a href="https://showlab.github.io/Code2Video/#llm">Large Language Models</a></b> · 2:47<br>What happens between your question and the next word</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#determinant"><img src="assets/films/determinant.webp" width="100%" alt="Animated preview of The Determinant"></a><br><b><a href="https://showlab.github.io/Code2Video/#determinant">The Determinant</a></b> · 2:25<br>How much does a matrix scale area?</td>
+    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#fourier"><img src="assets/films/fourier.webp" width="100%" alt="Animated preview of Pure Fourier Series"></a><br><b><a href="https://showlab.github.io/Code2Video/#fourier">Pure Fourier Series</a></b> · 3:07<br>Building any shape from spinning circles</td>
+  </tr>
+</table>
+
+<sub>Made in December 2026 by Claude Opus 5.6, writing HTML Canvas and Three.js. The voice is [Kokoro](https://github.com/hexgrad/kokoro), an open speech model. These films are separate from the paper: they do not use its pipeline and are not part of its experiments.</sub>
+
+## 📄 From the Paper
+
+The videos below were made by the Code2Video agents, which write Manim.
 
 https://github.com/user-attachments/assets/d906423f-734a-41c9-b102-b113ad3b3c25
 
@@ -164,6 +186,7 @@ https://github.com/user-attachments/assets/d906423f-734a-41c9-b102-b113ad3b3c25
 ## 🔥 Update
 **Any contributions are welcome!**
 
+- [x] `2026.12.28` We release [six new films](https://showlab.github.io/Code2Video/#films) drawn entirely in code, and [Awesome Code2Video](./awesome/README.md), a hand-picked list of papers, benchmarks and tools.
 - [x] `2026.08.23` Code2Video has reached 2000 stars!
 - [x] `2026.05.01` Code2Video has been accepted to [ICML 2026](https://icml.cc/)!
 - [x] `2025.11.06` We optimized `requirements.txt`, which resulted in an 80-90% reduction in installation time. Thanks to [daxiongshu](https://github.com/daxiongshu)!
@@ -177,6 +200,8 @@ https://github.com/user-attachments/assets/d906423f-734a-41c9-b102-b113ad3b3c25
 ---
 
 ### Table of Contents
+- [🎬 Six New Films](#-six-new-films-drawn-entirely-in-code)
+- [✨ Awesome Code2Video](./awesome/README.md)
 - [🌟 Overview](#-overview)
 - [🚀 Quick Start: Code2Video](#-try-code2video)
   - [1. Requirements](#1-requirements)
