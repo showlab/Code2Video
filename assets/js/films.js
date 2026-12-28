@@ -61,11 +61,20 @@
     $('.stage').scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'nearest' });
   }));
 
-  // links from the README, such as .../Code2Video/#euler
-  const fromHash = () => { const id = location.hash.slice(1); if (FILMS[id]) { select(id); box.scrollIntoView(); } };
-  select('hanoi'); fromHash();
-  addEventListener('hashchange', fromHash);
-  addEventListener('load', () => { fromHash(); document.fonts.ready.then(fromHash); });
+  // links from the README, such as .../Code2Video/#euler or #then-and-now: go there at once, and
+  // again when images and fonts have moved the page, unless the visitor has started to use it
+  let used = false;
+  const fresh = performance.getEntriesByType('navigation')[0]?.type === 'navigate';
+  ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach(e => addEventListener(e, () => { used = true; }, { once: true, passive: true }));
+  const fromHash = behavior => {
+    const id = location.hash.slice(1), goal = FILMS[id] ? box : id && document.getElementById(id);
+    if (FILMS[id] && id !== now) select(id);
+    if (goal && behavior) goal.scrollIntoView({ behavior });
+  };
+  const arrive = () => { if (!used) fromHash(fresh && 'instant'); };
+  select('hanoi'); arrive();
+  addEventListener('hashchange', () => fromHash('auto'));
+  addEventListener('load', () => { arrive(); document.fonts.ready.then(arrive); });
 
   // then and now: two silent clips of the same length, on the same idea
   const pair = [$('#then-video'), $('#now-video')], tabs = [...document.querySelectorAll('.tabs button')];
