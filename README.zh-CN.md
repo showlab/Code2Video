@@ -31,6 +31,9 @@
 
 ## 🔥 更新
 - [x] [2026.12.28] 发布[全部由代码画出的新影片](https://showlab.github.io/Code2Video/#films)、[与 2025 年视频的对比](https://showlab.github.io/Code2Video/#then-and-now)，以及精选资源清单 [Awesome Code2Video](./awesome/README.md)，收录相关论文、评测和工具。
+- [x] [2026.8.23] Code2Video 的 star 数达到 2000！
+- [x] [2026.5.1] Code2Video 被 [ICML 2026](https://icml.cc/) 接收！
+- [x] [2025.11.6] 我们优化了 `requirements.txt`，安装时间减少了 80–90%。感谢 [daxiongshu](https://github.com/daxiongshu)！
 - [x] [2025.10.11] 近期收到关于 [ICONFINDER](https://www.iconfinder.com/account/applications) 注册问题的反馈，在 [MMMC](https://huggingface.co/datasets/YanzheChen/MMMC/tree/main/assets) 数据集中更新了 Code2Video 自动收集的 icon，作为临时替代方案。
 - [x] [2025.10.6] 在 Huggingface 上更新了 [MMMC](https://huggingface.co/datasets/YanzheChen/MMMC) 数据集。
 - [x] [2025.10.3] 感谢 @_akhaliq 在 [推特](https://x.com/_akhaliq/status/1974189217304780863)上分享我们的工作！
