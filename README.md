@@ -28,26 +28,50 @@
 </p>
 
 <p align="center">
+  <a href="https://showlab.github.io/Code2Video/#then-and-now">⏳ Then and Now</a> &nbsp; | &nbsp;
   <a href="https://showlab.github.io/Code2Video/#films">🎬 New Films</a> &nbsp; | &nbsp;
   <a href="./awesome/README.md">✨ Awesome Code2Video</a>
 </p>
 
-## 🎬 Six New Films, Drawn Entirely in Code
+## ⏳ Then and Now
 
-Six topics from our showcase, each told again as a short narrated film. Every film is a program that computes every frame, so shapes, formulas and timing are exact. No video model is used. **Click a picture to watch it with sound, chapters and captions.**
+In October 2025, Code2Video was the first paper on arXiv to carry that name. Its agents turned a topic into a whole lesson by writing code. Here are their videos beside our new films, each pair on the same idea. [Compare all the lessons on the project page](https://showlab.github.io/Code2Video/#then-and-now).
+
+<table>
+  <tr><th width="50%">October 2025<br><sub>Code2Video agents, writing Manim</sub></th><th width="50%">December 2026<br><sub>Claude Opus 5.6, writing Canvas and Three.js</sub></th></tr>
+  <tr><td><img src="assets/then-now/hanoi-2025.webp" width="100%" alt="The Tower of Hanoi, 2025"></td><td><a href="https://showlab.github.io/Code2Video/#hanoi"><img src="assets/then-now/hanoi-2026.webp" width="100%" alt="The Tower of Hanoi, 2026"></a></td></tr>
+  <tr><td colspan="2" align="center"><b>The Tower of Hanoi</b>: counting in binary solves the puzzle</td></tr>
+  <tr><td><img src="assets/then-now/curves-2025.webp" width="100%" alt="Space-filling Curves, 2025"></td><td><a href="https://showlab.github.io/Code2Video/#curves"><img src="assets/then-now/curves-2026.webp" width="100%" alt="Space-filling Curves, 2026"></a></td></tr>
+  <tr><td colspan="2" align="center"><b>Space-filling Curves</b>: the curve gets finer step by step</td></tr>
+  <tr><td><img src="assets/then-now/llm-2025.webp" width="100%" alt="Large Language Models, 2025"></td><td><a href="https://showlab.github.io/Code2Video/#llm"><img src="assets/then-now/llm-2026.webp" width="100%" alt="Large Language Models, 2026"></a></td></tr>
+  <tr><td colspan="2" align="center"><b>Large Language Models</b>: attention links one word to the others</td></tr>
+</table>
+
+The field has grown quickly since. Each dot is a paper or a benchmark in [our list](./awesome/README.md): 16 came before Code2Video and 62 after it. The list is our own selection, not a full count.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="awesome/growth-dark.svg">
+    <img src="awesome/growth.svg" width="100%" alt="Dot chart of papers and benchmarks per half year: 2, 3, 2 and 6 up to early 2025, then 8, 20 and 38. Code2Video appeared in October 2025.">
+  </picture>
+</p>
+
+Others now use the name for the whole approach: the [HeyGen Code2Video Benchmark](https://www.heygen.com/research/introducing-code2video-benchmark), [Code2Video-Compass](https://arxiv.org/abs/2610.28416), the open model [SenseNova 6.8 Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) and [Coda-DaVinci](https://arxiv.org/abs/2611.26595).
+
+## 🎬 New Films, Drawn Entirely in Code
+
+Each film is a program that computes every frame, so shapes, formulas and timing are exact. No video model is used. **Click a picture to watch it with sound, chapters and captions.**
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#hanoi"><img src="assets/films/hanoi.webp" width="100%" alt="Animated preview of The Tower of Hanoi"></a><br><b><a href="https://showlab.github.io/Code2Video/#hanoi">The Tower of Hanoi</a></b> · 2:57<br>How a hard puzzle hides an easy one</td>
-    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#euler"><img src="assets/films/euler.webp" width="100%" alt="Animated preview of Euler’s Formula"></a><br><b><a href="https://showlab.github.io/Code2Video/#euler">Euler’s Formula</a></b> · 2:45<br>Why walking in a circle leads to −1</td>
+    <td width="33%" valign="top"><a href="https://showlab.github.io/Code2Video/#hanoi"><img src="assets/films/hanoi.webp" width="100%" alt="Animated preview of The Tower of Hanoi"></a><br><b><a href="https://showlab.github.io/Code2Video/#hanoi">The Tower of Hanoi</a></b> · 2:57</td>
+    <td width="33%" valign="top"><a href="https://showlab.github.io/Code2Video/#euler"><img src="assets/films/euler.webp" width="100%" alt="Animated preview of Euler’s Formula"></a><br><b><a href="https://showlab.github.io/Code2Video/#euler">Euler’s Formula</a></b> · 2:45</td>
+    <td width="33%" valign="top"><a href="https://showlab.github.io/Code2Video/#curves"><img src="assets/films/curves.webp" width="100%" alt="Animated preview of Space-filling Curves"></a><br><b><a href="https://showlab.github.io/Code2Video/#curves">Space-filling Curves</a></b> · 2:42</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#curves"><img src="assets/films/curves.webp" width="100%" alt="Animated preview of Space-filling Curves"></a><br><b><a href="https://showlab.github.io/Code2Video/#curves">Space-filling Curves</a></b> · 2:42<br>How a line can cover a square</td>
-    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#llm"><img src="assets/films/llm.webp" width="100%" alt="Animated preview of Large Language Models"></a><br><b><a href="https://showlab.github.io/Code2Video/#llm">Large Language Models</a></b> · 2:47<br>What happens between your question and the next word</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#determinant"><img src="assets/films/determinant.webp" width="100%" alt="Animated preview of The Determinant"></a><br><b><a href="https://showlab.github.io/Code2Video/#determinant">The Determinant</a></b> · 2:25<br>How much does a matrix scale area?</td>
-    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#fourier"><img src="assets/films/fourier.webp" width="100%" alt="Animated preview of Pure Fourier Series"></a><br><b><a href="https://showlab.github.io/Code2Video/#fourier">Pure Fourier Series</a></b> · 3:07<br>Building any shape from spinning circles</td>
+    <td width="33%" valign="top"><a href="https://showlab.github.io/Code2Video/#llm"><img src="assets/films/llm.webp" width="100%" alt="Animated preview of Large Language Models"></a><br><b><a href="https://showlab.github.io/Code2Video/#llm">Large Language Models</a></b> · 2:47</td>
+    <td width="33%" valign="top"><a href="https://showlab.github.io/Code2Video/#determinant"><img src="assets/films/determinant.webp" width="100%" alt="Animated preview of The Determinant"></a><br><b><a href="https://showlab.github.io/Code2Video/#determinant">The Determinant</a></b> · 2:25</td>
+    <td width="33%" valign="top"><a href="https://showlab.github.io/Code2Video/#fourier"><img src="assets/films/fourier.webp" width="100%" alt="Animated preview of Pure Fourier Series"></a><br><b><a href="https://showlab.github.io/Code2Video/#fourier">Pure Fourier Series</a></b> · 3:07</td>
   </tr>
 </table>
 
@@ -186,7 +210,7 @@ https://github.com/user-attachments/assets/d906423f-734a-41c9-b102-b113ad3b3c25
 ## 🔥 Update
 **Any contributions are welcome!**
 
-- [x] `2026.12.28` We release [six new films](https://showlab.github.io/Code2Video/#films) drawn entirely in code, and [Awesome Code2Video](./awesome/README.md), a hand-picked list of papers, benchmarks and tools.
+- [x] `2026.12.28` We release [new films](https://showlab.github.io/Code2Video/#films) drawn entirely in code, a [comparison with our 2025 videos](https://showlab.github.io/Code2Video/#then-and-now), and [Awesome Code2Video](./awesome/README.md), a hand-picked list of papers, benchmarks and tools.
 - [x] `2026.08.23` Code2Video has reached 2000 stars!
 - [x] `2026.05.01` Code2Video has been accepted to [ICML 2026](https://icml.cc/)!
 - [x] `2025.11.06` We optimized `requirements.txt`, which resulted in an 80-90% reduction in installation time. Thanks to [daxiongshu](https://github.com/daxiongshu)!
@@ -200,7 +224,8 @@ https://github.com/user-attachments/assets/d906423f-734a-41c9-b102-b113ad3b3c25
 ---
 
 ### Table of Contents
-- [🎬 Six New Films](#-six-new-films-drawn-entirely-in-code)
+- [⏳ Then and Now](#-then-and-now)
+- [🎬 New Films](#-new-films-drawn-entirely-in-code)
 - [✨ Awesome Code2Video](./awesome/README.md)
 - [🌟 Overview](#-overview)
 - [🚀 Quick Start: Code2Video](#-try-code2video)

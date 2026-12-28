@@ -4,6 +4,7 @@
     {
       "name": "Papers",
       "id": "papers",
+      "about": "How models learn to make video by writing code.",
       "groups": [
         {
           "name": "Explainers and lessons",
@@ -721,6 +722,7 @@
     {
       "name": "Benchmarks",
       "id": "benchmarks",
+      "about": "How good the results are, and how to measure that.",
       "groups": [
         {
           "name": "Making a video from a brief",
@@ -949,6 +951,7 @@
     {
       "name": "Engines",
       "id": "engines",
+      "about": "Software that turns a program into moving pictures.",
       "groups": [
         {
           "name": "Mathematics and explainers",
@@ -1060,7 +1063,7 @@
           "items": [
             {
               "name": "Three.js",
-              "desc": "3D for the web. Drew the 3D scenes in our six films.",
+              "desc": "3D for the web. Drew the 3D scenes in our new films.",
               "links": {
                 "code": "https://github.com/mrdoob/three.js",
                 "site": "https://threejs.org"
@@ -1158,6 +1161,7 @@
     {
       "name": "Agents and skills",
       "id": "agents",
+      "about": "Tools that you can install and use today.",
       "groups": [
         {
           "name": "Ready to use with a coding agent",
@@ -1243,13 +1247,14 @@
     {
       "name": "Voice and type",
       "id": "voice",
+      "about": "Narration and formulas for your video.",
       "groups": [
         {
           "name": "Narration and formulas",
           "items": [
             {
               "name": "Kokoro",
-              "desc": "A small open voice model with word timings. The narrator of our six films.",
+              "desc": "A small open voice model with word timings. The narrator of our new films.",
               "links": {
                 "code": "https://github.com/hexgrad/kokoro",
                 "site": "https://huggingface.co/hexgrad/Kokoro-82M"
@@ -1285,6 +1290,7 @@
     {
       "name": "Learn and look",
       "id": "learn",
+      "about": "Lessons worth studying, and longer lists.",
       "groups": [
         {
           "name": "Study the best",

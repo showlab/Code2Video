@@ -6,18 +6,22 @@
 
 **Code2Video** means that a model writes a program and the program draws the video. The result is sharp, exact, editable and repeatable.
 
-This is a hand-picked list of 127 papers, benchmarks and tools, each with one line on what it is for. It lives next to [Code2Video](../README.md), our agent for teaching videos. **[Search and filter it on the web](https://showlab.github.io/Code2Video/awesome.html)**
+This is a hand-picked list of 127 papers, benchmarks and tools, each with one line on what it is for. It lives next to [Code2Video](../README.md), our agent for teaching videos. **[Open the web version, with search and a side menu](https://showlab.github.io/Code2Video/awesome.html)**
 
 ## Contents
 
-- **[Papers](#papers)** (61)<br>[Explainers and lessons](#explainers-and-lessons) · [Motion graphics and general video](#motion-graphics-and-general-video) · [Papers and slides to video](#papers-and-slides-to-video) · [Data videos](#data-videos) · [Vector animation](#vector-animation) · [3D scenes and worlds as code](#3d-scenes-and-worlds-as-code) · [Code that guides a video model](#code-that-guides-a-video-model) · [Code as a description of video](#code-as-a-description-of-video) · [Surveys and analysis](#surveys-and-analysis)
-- **[Benchmarks](#benchmarks)** (19)<br>[Making a video from a brief](#making-a-video-from-a-brief) · [Rebuilding and editing](#rebuilding-and-editing) · [3D and previsualisation](#3d-and-previsualisation)
-- **[Engines](#engines)** (23)<br>[Mathematics and explainers](#mathematics-and-explainers) · [Web pages to video files](#web-pages-to-video-files) · [Drawing and motion libraries](#drawing-and-motion-libraries) · [3D, editing and encoding](#3d-editing-and-encoding)
-- **[Agents and skills](#agents-and-skills)** (9)<br>[Ready to use with a coding agent](#ready-to-use-with-a-coding-agent) · [Complete systems and open models](#complete-systems-and-open-models)
-- **[Voice and type](#voice-and-type)** (4)
-- **[Learn and look](#learn-and-look)** (11)<br>[Study the best](#study-the-best) · [Other lists, with more papers](#other-lists-with-more-papers)
+<table>
+<tr><td width="190" valign="top"><b><a href="#papers">Papers</a></b> (61)</td><td width="770" valign="top">How models learn to make video by writing code.<br><sub><a href="#explainers-and-lessons">Explainers and lessons</a> · <a href="#motion-graphics-and-general-video">Motion graphics and general video</a> · <a href="#papers-and-slides-to-video">Papers and slides to video</a> · <a href="#data-videos">Data videos</a> · <a href="#vector-animation">Vector animation</a> · <a href="#3d-scenes-and-worlds-as-code">3D scenes and worlds as code</a> · <a href="#code-that-guides-a-video-model">Code that guides a video model</a> · <a href="#code-as-a-description-of-video">Code as a description of video</a> · <a href="#surveys-and-analysis">Surveys and analysis</a></sub></td></tr>
+<tr><td width="190" valign="top"><b><a href="#benchmarks">Benchmarks</a></b> (19)</td><td width="770" valign="top">How good the results are, and how to measure that.<br><sub><a href="#making-a-video-from-a-brief">Making a video from a brief</a> · <a href="#rebuilding-and-editing">Rebuilding and editing</a> · <a href="#3d-and-previsualisation">3D and previsualisation</a></sub></td></tr>
+<tr><td width="190" valign="top"><b><a href="#engines">Engines</a></b> (23)</td><td width="770" valign="top">Software that turns a program into moving pictures.<br><sub><a href="#mathematics-and-explainers">Mathematics and explainers</a> · <a href="#web-pages-to-video-files">Web pages to video files</a> · <a href="#drawing-and-motion-libraries">Drawing and motion libraries</a> · <a href="#3d-editing-and-encoding">3D, editing and encoding</a></sub></td></tr>
+<tr><td width="190" valign="top"><b><a href="#agents-and-skills">Agents and skills</a></b> (9)</td><td width="770" valign="top">Tools that you can install and use today.<br><sub><a href="#ready-to-use-with-a-coding-agent">Ready to use with a coding agent</a> · <a href="#complete-systems-and-open-models">Complete systems and open models</a></sub></td></tr>
+<tr><td width="190" valign="top"><b><a href="#voice-and-type">Voice and type</a></b> (4)</td><td width="770" valign="top">Narration and formulas for your video.</td></tr>
+<tr><td width="190" valign="top"><b><a href="#learn-and-look">Learn and look</a></b> (11)</td><td width="770" valign="top">Lessons worth studying, and longer lists.<br><sub><a href="#study-the-best">Study the best</a> · <a href="#other-lists-with-more-papers">Other lists, with more papers</a></sub></td></tr>
+</table>
 
 ## Papers
+
+How models learn to make video by writing code.
 
 ### Explainers and lessons
 
@@ -143,6 +147,8 @@ What programs can say about motion that captions cannot.
 
 ## Benchmarks
 
+How good the results are, and how to measure that.
+
 ### Making a video from a brief
 
 <table>
@@ -179,6 +185,8 @@ What programs can say about motion that captions cannot.
 
 ## Engines
 
+Software that turns a program into moving pictures.
+
 ### Mathematics and explainers
 
 <table>
@@ -204,7 +212,7 @@ What programs can say about motion that captions cannot.
 ### Drawing and motion libraries
 
 <table>
-<tr><td width="230" valign="top"><b><a href="https://threejs.org">Three.js</a></b></td><td width="640" valign="top">3D for the web. Drew the 3D scenes in our six films.</td><td width="90" valign="top"><a href="https://github.com/mrdoob/three.js">Code</a><br><a href="https://threejs.org">Website</a></td></tr>
+<tr><td width="230" valign="top"><b><a href="https://threejs.org">Three.js</a></b></td><td width="640" valign="top">3D for the web. Drew the 3D scenes in our new films.</td><td width="90" valign="top"><a href="https://github.com/mrdoob/three.js">Code</a><br><a href="https://threejs.org">Website</a></td></tr>
 <tr><td width="230" valign="top"><b><a href="https://gsap.com">GSAP</a></b></td><td width="640" valign="top">Timelines and easing for anything JavaScript can reach.</td><td width="90" valign="top"><a href="https://github.com/greensock/GSAP">Code</a><br><a href="https://gsap.com">Website</a></td></tr>
 <tr><td width="230" valign="top"><b><a href="https://animejs.com">Anime.js</a></b></td><td width="640" valign="top">A light animation engine for the web.</td><td width="90" valign="top"><a href="https://github.com/juliangarnier/anime">Code</a><br><a href="https://animejs.com">Website</a></td></tr>
 <tr><td width="230" valign="top"><b><a href="https://d3js.org">D3</a></b></td><td width="640" valign="top">The foundation of moving data graphics.</td><td width="90" valign="top"><a href="https://github.com/d3/d3">Code</a><br><a href="https://d3js.org">Website</a></td></tr>
@@ -223,6 +231,8 @@ What programs can say about motion that captions cannot.
 </table>
 
 ## Agents and skills
+
+Tools that you can install and use today.
 
 ### Ready to use with a coding agent
 
@@ -245,16 +255,20 @@ What programs can say about motion that captions cannot.
 
 ## Voice and type
 
+Narration and formulas for your video.
+
 ### Narration and formulas
 
 <table>
-<tr><td width="230" valign="top"><b><a href="https://huggingface.co/hexgrad/Kokoro-82M">Kokoro</a></b></td><td width="640" valign="top">A small open voice model with word timings. The narrator of our six films.</td><td width="90" valign="top"><a href="https://github.com/hexgrad/kokoro">Code</a><br><a href="https://huggingface.co/hexgrad/Kokoro-82M">Website</a></td></tr>
+<tr><td width="230" valign="top"><b><a href="https://huggingface.co/hexgrad/Kokoro-82M">Kokoro</a></b></td><td width="640" valign="top">A small open voice model with word timings. The narrator of our new films.</td><td width="90" valign="top"><a href="https://github.com/hexgrad/kokoro">Code</a><br><a href="https://huggingface.co/hexgrad/Kokoro-82M">Website</a></td></tr>
 <tr><td width="230" valign="top"><b><a href="https://github.com/rany2/edge-tts">edge-tts</a></b></td><td width="640" valign="top">Microsoft Edge voices from Python, with subtitles.</td><td width="90" valign="top"><a href="https://github.com/rany2/edge-tts">Code</a></td></tr>
 <tr><td width="230" valign="top"><b><a href="https://voiceover.manim.community/en/stable">Manim Voiceover</a></b></td><td width="640" valign="top">Keeps narration and Manim animation in step.</td><td width="90" valign="top"><a href="https://github.com/ManimCommunity/manim-voiceover">Code</a><br><a href="https://voiceover.manim.community/en/stable">Website</a></td></tr>
 <tr><td width="230" valign="top"><b><a href="https://www.mathjax.org/">MathJax</a></b></td><td width="640" valign="top">Beautiful formulas in the browser.</td><td width="90" valign="top"><a href="https://github.com/mathjax/MathJax">Code</a><br><a href="https://www.mathjax.org/">Website</a></td></tr>
 </table>
 
 ## Learn and look
+
+Lessons worth studying, and longer lists.
 
 ### Study the best
 

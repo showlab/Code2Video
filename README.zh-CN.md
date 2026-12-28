@@ -24,26 +24,50 @@
 </p>
 
 <p align="center">
+  <a href="https://showlab.github.io/Code2Video/#then-and-now">⏳ 从当时到现在</a> &nbsp; | &nbsp;
   <a href="https://showlab.github.io/Code2Video/#films">🎬 新影片</a> &nbsp; | &nbsp;
   <a href="./awesome/README.md">✨ Awesome Code2Video 资源清单</a>
 </p>
 
-## 🎬 六部新影片，全部由代码画出
+## ⏳ 从当时到现在
 
-我们从展示页中选了六个主题，各重新做成一部带英文旁白的短片。每部影片都是一个程序，每一帧都由它计算得出，所以图形、公式和时间点都是准确的，没有使用视频生成模型。**点击画面即可观看完整影片，带声音、章节和字幕。**
+2025 年 10 月，Code2Video 成为 arXiv 上第一篇以此命名的论文：智能体通过写代码，把一个知识点变成一整节课。下面把当时的视频和我们的新影片放在一起，每一对讲的是同一个概念。[在项目主页对比全部主题](https://showlab.github.io/Code2Video/#then-and-now)。
+
+<table>
+  <tr><th width="50%">2025 年 10 月<br><sub>Code2Video 智能体，编写 Manim</sub></th><th width="50%">2026 年 12 月<br><sub>Claude Opus 5.6，编写 Canvas 和 Three.js</sub></th></tr>
+  <tr><td><img src="assets/then-now/hanoi-2025.webp" width="100%" alt="汉诺塔，2025 年"></td><td><a href="https://showlab.github.io/Code2Video/#hanoi"><img src="assets/then-now/hanoi-2026.webp" width="100%" alt="汉诺塔，2026 年"></a></td></tr>
+  <tr><td colspan="2" align="center"><b>汉诺塔</b>：用二进制计数解开谜题</td></tr>
+  <tr><td><img src="assets/then-now/curves-2025.webp" width="100%" alt="空间填充曲线，2025 年"></td><td><a href="https://showlab.github.io/Code2Video/#curves"><img src="assets/then-now/curves-2026.webp" width="100%" alt="空间填充曲线，2026 年"></a></td></tr>
+  <tr><td colspan="2" align="center"><b>空间填充曲线</b>：曲线一步步变密</td></tr>
+  <tr><td><img src="assets/then-now/llm-2025.webp" width="100%" alt="大语言模型，2025 年"></td><td><a href="https://showlab.github.io/Code2Video/#llm"><img src="assets/then-now/llm-2026.webp" width="100%" alt="大语言模型，2026 年"></a></td></tr>
+  <tr><td colspan="2" align="center"><b>大语言模型</b>：注意力把一个词和其他词联系起来</td></tr>
+</table>
+
+此后这个方向发展很快。图中每个点是[我们的清单](./awesome/README.md)里的一篇论文或一项评测：Code2Video 之前有 16 项，之后有 62 项。清单由我们挑选，并非完整统计。
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="awesome/growth-dark.svg">
+    <img src="awesome/growth.svg" width="100%" alt="论文与评测数量点图，每半年一列：2025 年初及以前为 2、3、2、6，之后为 8、20、38。Code2Video 发表于 2025 年 10 月。">
+  </picture>
+</p>
+
+这个名字如今也被用来指代整个方向：[HeyGen Code2Video Benchmark](https://www.heygen.com/research/introducing-code2video-benchmark)、[Code2Video-Compass](https://arxiv.org/abs/2610.28416)、开源模型 [SenseNova 6.8 Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) 和 [Coda-DaVinci](https://arxiv.org/abs/2611.26595)。
+
+## 🎬 新影片，全部由代码画出
+
+每部影片都是一个程序，每一帧都由它计算得出，所以图形、公式和时间点都是准确的，没有使用视频生成模型。**点击画面即可观看完整影片，带英文旁白、章节和字幕。**
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#hanoi"><img src="assets/films/hanoi.webp" width="100%" alt="汉诺塔动态预览"></a><br><b><a href="https://showlab.github.io/Code2Video/#hanoi">汉诺塔 The Tower of Hanoi</a></b> · 2:57<br>看起来很难的谜题，里面藏着一个简单的谜题</td>
-    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#euler"><img src="assets/films/euler.webp" width="100%" alt="欧拉公式动态预览"></a><br><b><a href="https://showlab.github.io/Code2Video/#euler">欧拉公式 Euler’s Formula</a></b> · 2:45<br>为什么绕着圆走半圈会到达 −1</td>
+    <td width="33%" valign="top"><a href="https://showlab.github.io/Code2Video/#hanoi"><img src="assets/films/hanoi.webp" width="100%" alt="汉诺塔动态预览"></a><br><b><a href="https://showlab.github.io/Code2Video/#hanoi">汉诺塔</a></b> · 2:57</td>
+    <td width="33%" valign="top"><a href="https://showlab.github.io/Code2Video/#euler"><img src="assets/films/euler.webp" width="100%" alt="欧拉公式动态预览"></a><br><b><a href="https://showlab.github.io/Code2Video/#euler">欧拉公式</a></b> · 2:45</td>
+    <td width="33%" valign="top"><a href="https://showlab.github.io/Code2Video/#curves"><img src="assets/films/curves.webp" width="100%" alt="空间填充曲线动态预览"></a><br><b><a href="https://showlab.github.io/Code2Video/#curves">空间填充曲线</a></b> · 2:42</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#curves"><img src="assets/films/curves.webp" width="100%" alt="空间填充曲线动态预览"></a><br><b><a href="https://showlab.github.io/Code2Video/#curves">空间填充曲线 Space-filling Curves</a></b> · 2:42<br>一条线如何铺满整个正方形</td>
-    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#llm"><img src="assets/films/llm.webp" width="100%" alt="大语言模型动态预览"></a><br><b><a href="https://showlab.github.io/Code2Video/#llm">大语言模型 Large Language Models</a></b> · 2:47<br>从你的问题到下一个词，中间发生了什么</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#determinant"><img src="assets/films/determinant.webp" width="100%" alt="行列式动态预览"></a><br><b><a href="https://showlab.github.io/Code2Video/#determinant">行列式 The Determinant</a></b> · 2:25<br>矩阵把面积放大了多少倍</td>
-    <td width="50%" valign="top"><a href="https://showlab.github.io/Code2Video/#fourier"><img src="assets/films/fourier.webp" width="100%" alt="纯傅里叶级数动态预览"></a><br><b><a href="https://showlab.github.io/Code2Video/#fourier">纯傅里叶级数 Pure Fourier Series</a></b> · 3:07<br>用旋转的圆画出任意图形</td>
+    <td width="33%" valign="top"><a href="https://showlab.github.io/Code2Video/#llm"><img src="assets/films/llm.webp" width="100%" alt="大语言模型动态预览"></a><br><b><a href="https://showlab.github.io/Code2Video/#llm">大语言模型</a></b> · 2:47</td>
+    <td width="33%" valign="top"><a href="https://showlab.github.io/Code2Video/#determinant"><img src="assets/films/determinant.webp" width="100%" alt="行列式动态预览"></a><br><b><a href="https://showlab.github.io/Code2Video/#determinant">行列式</a></b> · 2:25</td>
+    <td width="33%" valign="top"><a href="https://showlab.github.io/Code2Video/#fourier"><img src="assets/films/fourier.webp" width="100%" alt="纯傅里叶级数动态预览"></a><br><b><a href="https://showlab.github.io/Code2Video/#fourier">纯傅里叶级数</a></b> · 3:07</td>
   </tr>
 </table>
 
@@ -54,7 +78,7 @@
 ---
 
 ## 🔥 更新
-- [x] [2026.12.28] 发布[六部全部由代码画出的新影片](https://showlab.github.io/Code2Video/#films)，以及精选资源清单 [Awesome Code2Video](./awesome/README.md)，收录相关论文、评测和工具。
+- [x] [2026.12.28] 发布[全部由代码画出的新影片](https://showlab.github.io/Code2Video/#films)、[与 2025 年视频的对比](https://showlab.github.io/Code2Video/#then-and-now)，以及精选资源清单 [Awesome Code2Video](./awesome/README.md)，收录相关论文、评测和工具。
 - [x] [2025.10.11] 近期收到关于 [ICONFINDER](https://www.iconfinder.com/account/applications) 注册问题的反馈，在 [MMMC](https://huggingface.co/datasets/YanzheChen/MMMC/tree/main/assets) 数据集中更新了 Code2Video 自动收集的 icon，作为临时替代方案。
 - [x] [2025.10.6] 在 Huggingface 上更新了 [MMMC](https://huggingface.co/datasets/YanzheChen/MMMC) 数据集。
 - [x] [2025.10.3] 感谢 @_akhaliq 在 [推特](https://x.com/_akhaliq/status/1974189217304780863)上分享我们的工作！
@@ -64,7 +88,8 @@
 ---
 
 ### 目录
-- [🎬 六部新影片](#-六部新影片全部由代码画出)
+- [⏳ 从当时到现在](#-从当时到现在)
+- [🎬 新影片](#-新影片全部由代码画出)
 - [✨ Awesome Code2Video](./awesome/README.md)
 - [🌟 项目总览](#-项目总览)
 - [🚀 快速上手](#-快速上手)
