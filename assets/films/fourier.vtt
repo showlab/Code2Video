@@ -1,0 +1,144 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:05.093
+Here is a wave with sharp corners. And
+here is a set of spinning circles.
+
+2
+00:00:05.613 --> 00:00:08.457
+The first can be built
+entirely out of the second.
+
+3
+00:00:14.877 --> 00:00:18.520
+Watch the height of one spinning
+arrow, and it draws a sine wave.
+
+4
+00:00:19.540 --> 00:00:23.354
+On its tip, put a smaller arrow,
+spinning three times as fast.
+
+5
+00:00:23.974 --> 00:00:26.944
+Then one spinning five
+times as fast, then seven.
+
+6
+00:00:27.764 --> 00:00:31.241
+With every new arrow, the sum
+moves closer to a square wave.
+
+7
+00:00:31.761 --> 00:00:34.663
+After fifty arrows, the
+corners are almost sharp.
+
+8
+00:00:35.183 --> 00:00:38.108
+One small overshoot
+stays beside every jump.
+
+9
+00:00:38.128 --> 00:00:41.120
+More arrows make it
+thinner, but not shorter.
+
+10
+00:00:41.140 --> 00:00:43.061
+That is the Gibbs phenomenon.
+
+11
+00:00:44.781 --> 00:00:49.295
+Joseph Fourier's idea was that this
+works for repeating signals of almost
+
+12
+00:00:49.315 --> 00:00:49.916
+any shape.
+
+13
+00:00:50.436 --> 00:00:52.958
+Each one is a sum of spinning arrows.
+
+14
+00:00:52.978 --> 00:00:57.287
+The number n says how many turns
+an arrow makes in each period.
+
+15
+00:00:57.307 --> 00:01:01.891
+And c_n, a complex number, gives
+its length and its starting angle.
+
+16
+00:01:03.611 --> 00:01:06.932
+But how do we find the right
+arrows for a given signal?
+
+17
+00:01:06.952 --> 00:01:08.876
+The trick is to take an average.
+
+18
+00:01:09.396 --> 00:01:14.415
+Over whole turns, a spinning arrow
+points in every direction equally, so it
+
+19
+00:01:14.435 --> 00:01:18.647
+averages to zero. Only an arrow
+that stands still will survive.
+
+20
+00:01:19.067 --> 00:01:23.678
+So to measure arrow number two, spin
+the whole picture backward, twice per
+
+21
+00:01:23.698 --> 00:01:27.933
+period. Now arrow two stands still,
+and all the others keep turning.
+
+22
+00:01:28.453 --> 00:01:31.858
+Take the average, and
+everything else disappears.
+
+23
+00:01:31.878 --> 00:01:33.746
+What is left is exactly c₂.
+
+24
+00:01:35.666 --> 00:01:40.279
+Now let the signal be a drawing. One
+point runs around an outline in the
+
+25
+00:01:40.299 --> 00:01:42.789
+complex plane, and that motion repeats.
+
+26
+00:01:43.309 --> 00:01:47.098
+We measure its arrows, join them
+tip to tail, and let them spin.
+
+27
+00:01:56.618 --> 00:02:00.073
+With a few arrows, we get
+a rough idea of the shape.
+
+28
+00:02:00.093 --> 00:02:02.612
+Every extra arrow adds a finer detail.
+
+29
+00:02:53.832 --> 00:02:58.874
+The same idea helps compress music and
+images, and reveals the notes inside
+
+30
+00:02:58.894 --> 00:03:03.193
+a sound. It all begins with a
+circle, turning at a steady speed.

@@ -1,0 +1,188 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:04.092
+A line has length, but no
+width. A square has area.
+
+2
+00:00:04.612 --> 00:00:07.533
+Could a single line pass through
+every point of a square?
+
+3
+00:00:08.053 --> 00:00:11.152
+In 1890, Giuseppe Peano
+proved that it can.
+
+4
+00:00:11.172 --> 00:00:15.939
+A year later, David Hilbert drew
+the version you are about to see.
+
+5
+00:00:22.159 --> 00:00:26.692
+Cut the square into four smaller
+squares, and join their centers with one
+
+6
+00:00:26.712 --> 00:00:28.127
+path. That is step one.
+
+7
+00:00:28.447 --> 00:00:32.414
+For step two, shrink that path,
+and put a copy in each quarter.
+
+8
+00:00:32.434 --> 00:00:37.160
+Turn the bottom two, and add three short
+links, so that it becomes one path
+
+9
+00:00:37.180 --> 00:00:37.540
+again.
+
+10
+00:00:38.060 --> 00:00:40.801
+Then repeat. Shrink, copy, turn, and link.
+
+11
+00:00:41.421 --> 00:00:46.121
+By step six, the path visits four
+thousand and ninety-six little squares,
+
+12
+00:00:46.141 --> 00:00:47.931
+and it never crosses itself.
+
+13
+00:00:50.051 --> 00:00:52.936
+Every step makes the path
+about twice as long.
+
+14
+00:00:52.956 --> 00:00:56.221
+The square never grows, but
+the length has no limit.
+
+15
+00:00:56.741 --> 00:01:00.754
+And yet, at every step, it is still
+a thin line with gaps around it.
+
+16
+00:01:00.774 --> 00:01:03.126
+So what does it mean to fill the square?
+
+17
+00:01:04.746 --> 00:01:09.540
+The answer is a limit. Give every point
+of the line a number, from zero to
+
+18
+00:01:09.560 --> 00:01:12.663
+one. Then follow one
+number, through every step.
+
+19
+00:01:13.183 --> 00:01:15.616
+Suppose we swept the square row by row.
+
+20
+00:01:15.636 --> 00:01:20.272
+With every step, our point is thrown
+to a new place, and it never settles.
+
+21
+00:01:21.492 --> 00:01:26.147
+On Hilbert's path, the point can't
+leave the small square it is in, and at
+
+22
+00:01:26.167 --> 00:01:28.611
+every step that square is half as wide.
+
+23
+00:01:28.631 --> 00:01:30.253
+So the point settles down.
+
+24
+00:01:31.273 --> 00:01:35.089
+The place where it settles is where
+the finished curve sends that number.
+
+25
+00:01:36.709 --> 00:01:41.328
+Now take any point in the square. It
+lies in one of the four quarters.
+
+26
+00:01:41.348 --> 00:01:44.907
+Inside that, in a smaller
+quarter, and so on, forever.
+
+27
+00:01:45.427 --> 00:01:49.153
+Each smaller square belongs to
+a shorter piece of the line.
+
+28
+00:01:49.173 --> 00:01:53.787
+The pieces close in on a single number,
+and the finished curve sends that
+
+29
+00:01:53.807 --> 00:01:55.565
+number exactly to our point.
+
+30
+00:01:56.085 --> 00:01:59.069
+So no point is missed. The
+curve fills the square.
+
+31
+00:02:00.989 --> 00:02:05.464
+This is more than a curiosity. Neighbors
+on the line stay neighbors in the
+
+32
+00:02:05.484 --> 00:02:05.889
+square.
+
+33
+00:02:06.409 --> 00:02:10.862
+Take a stretch of a row by row path,
+and it becomes a long thin band.
+
+34
+00:02:10.882 --> 00:02:15.724
+Take a stretch of the same length on
+Hilbert's path, and it stays together,
+
+35
+00:02:15.744 --> 00:02:17.085
+in one compact patch.
+
+36
+00:02:17.605 --> 00:02:22.207
+That is why some map systems and
+databases use this curve, to store nearby
+
+37
+00:02:22.227 --> 00:02:23.581
+places close together.
+
+38
+00:02:25.301 --> 00:02:27.826
+And the same idea works
+in three dimensions.
+
+39
+00:02:33.046 --> 00:02:37.738
+One line, with no width at all, folded
+again and again, until there is no
+
+40
+00:02:37.758 --> 00:02:38.836
+empty space left.

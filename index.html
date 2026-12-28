@@ -12,7 +12,13 @@
 
     <link rel="icon" href="./assets/images/logo.ico" type="image/x-icon">
 
-    <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/cover/">
+    <link rel="canonical" href="https://showlab.github.io/Code2Video/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Code2Video: A Code-centric Paradigm for Educational Video Generation">
+    <meta property="og:description" content="Teaching videos made by writing code. With six new films and a list of resources for making video with code.">
+    <meta property="og:url" content="https://showlab.github.io/Code2Video/">
+    <meta property="og:image" content="https://showlab.github.io/Code2Video/assets/films/card.jpg">
+    <meta name="twitter:card" content="summary_large_image">
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
 
@@ -99,6 +105,7 @@
 
     <!-- Custom styles for this template -->
     <link href="./assets/cover.css" rel="stylesheet">
+    <link href="./assets/films.css" rel="stylesheet">
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
 </head>
 
@@ -171,7 +178,7 @@
                     <small><sup>&#x2709</sup> Corresponding Author</small>
                 </p>
 
-                <p class="mt-4">
+                <p class="mt-4 d-flex flex-wrap justify-content-center gap-2">
                     <a href="https://github.com/showlab/Code2Video/" class="btn btn-outline-light">
                         Code
                     </a>
@@ -183,6 +190,12 @@
                     </a>
                     <a href="https://huggingface.co/datasets/YanzheChen/MMMC" class="btn btn-outline-light">
                         Dataset
+                    </a>
+                    <a href="./awesome.html" class="btn btn-outline-light">
+                        Awesome list
+                    </a>
+                    <a href="#films" class="btn btn-light">
+                        New films
                     </a>
                 </p>
             </div>
@@ -286,12 +299,73 @@
         </section>
 
 
+        <section class="films" id="films" aria-labelledby="films-title">
+            <div class="intro">
+                <h2 id="films-title">Six short lessons, drawn entirely in code</h2>
+                <p>Each film is a program that computes every frame, so shapes, formulas and timing are exact. No video model is used.</p>
+            </div>
+
+            <div class="stage">
+                <div class="screen">
+                    <video id="film-video" preload="none" playsinline poster="./assets/films/hanoi.webp"></video>
+                    <button class="play" type="button" aria-label="Play The Tower of Hanoi"><i><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M2 1.6v24.8a1 1 0 0 0 1.5.9l20-12.4a1 1 0 0 0 0-1.8L3.5.7A1 1 0 0 0 2 1.6z"/></svg></i></button>
+                </div>
+                <div class="about-film">
+                    <h3 id="film-title">The Tower of Hanoi</h3>
+                    <p id="film-about">How a hard puzzle hides an easy one.</p>
+                    <ol class="chapters" id="film-chapters" aria-label="Chapters"></ol>
+                </div>
+            </div>
+
+            <nav class="reel" aria-label="The six films">
+                <a href="#hanoi"><img src="./assets/films/hanoi.webp" width="1600" height="900" loading="lazy" alt=""><b>The Tower of Hanoi</b><small>2:57</small></a>
+                <a href="#euler"><img src="./assets/films/euler.webp" width="1600" height="900" loading="lazy" alt=""><b>Euler’s Formula</b><small>2:45</small></a>
+                <a href="#curves"><img src="./assets/films/curves.webp" width="1600" height="900" loading="lazy" alt=""><b>Space-filling Curves</b><small>2:42</small></a>
+                <a href="#llm"><img src="./assets/films/llm.webp" width="1600" height="900" loading="lazy" alt=""><b>Large Language Models</b><small>2:47</small></a>
+                <a href="#determinant"><img src="./assets/films/determinant.webp" width="1600" height="900" loading="lazy" alt=""><b>The Determinant</b><small>2:25</small></a>
+                <a href="#fourier"><img src="./assets/films/fourier.webp" width="1600" height="900" loading="lazy" alt=""><b>Pure Fourier Series</b><small>3:07</small></a>
+            </nav>
+
+            <div class="made">
+                <h3>From a sentence to a picture</h3>
+                <div class="steps">
+                    <div>
+                        <h4>The script</h4>
+                        <p>Words in braces are cues. The voice is made first, and each cue fires as its word is spoken.</p>
+                        <blockquote><mark>{four}</mark> Cut the square into four smaller squares, <mark>{u}</mark> and join their centers with one path.</blockquote>
+                    </div>
+                    <div>
+                        <h4>The code</h4>
+                        <p>One short function holds the whole curve: four smaller copies of itself, two of them turned.</p>
+                        <pre tabindex="0"><code>const <i>hilbert</i> = n =&gt; {
+  if (!n) return [[.5, .5]];
+  const q = <i>hilbert</i>(n - 1);
+  return [
+    ...q.map(([x, y]) =&gt; [y / 2, x / 2]),
+    ...q.map(([x, y]) =&gt; [x / 2, y / 2 + .5]),
+    ...q.map(([x, y]) =&gt; [x / 2 + .5, y / 2 + .5]),
+    ...q.map(([x, y]) =&gt; [1 - y / 2, .5 - x / 2])];
+};</code></pre>
+                    </div>
+                    <div>
+                        <h4>The picture</h4>
+                        <p>Your browser is running that function now. Drag to change the step.</p>
+                        <canvas id="curve" role="img" aria-label="Hilbert's curve at the chosen step"></canvas>
+                        <label for="curve-step"><span id="curve-n">Step 4</span><input type="range" id="curve-step" min="1" max="7" value="4"></label>
+                        <output id="curve-say" for="curve-step"></output>
+                    </div>
+                </div>
+            </div>
+
+            <p class="credit">Made in December 2026 by Claude Opus 5.6, writing HTML Canvas and <a href="https://threejs.org">Three.js</a>. The voice is <a href="https://huggingface.co/hexgrad/Kokoro-82M">Kokoro</a>, an open speech model. These films are separate from the paper. The showcase below is the work of its own agents, which write Manim.</p>
+        </section>
+
         <!-- <div class="album py-5 bg-body-tertiary"> -->
         <div class="album py-5 bg-dark">
             <h1 style="color: white; font-weight: normal;">
                 Showcase of Code2Video
             </h1>
-            <h4> <strong style="color: #70a8dc;">The videos below are generated via <b>Coding</b>.</strong> </h4>
+            <h4> <strong style="color: #70a8dc;">The videos below are generated via <b>Coding</b>, by the agents of the paper.</strong> </h4>
             </br>
             <div class="container">
                 <div class="row row-cols-1 row-cols-md-2 g-4" id="gallery-container">
@@ -870,13 +944,13 @@
                 <p style="text-align: justify;">
                     While recent generative models advance pixel-space video synthesis, they remain limited in
                     producing
-                    professional ecu videos, which demand disciplinary knowledge, precise visual structures, and
-                    coherent transitions, limiting their applicabilityl in educational scenarios. Intuitively, such
+                    professional educational videos, which demand disciplinary knowledge, precise visual structures, and
+                    coherent transitions, limiting their applicability in educational scenarios. Intuitively, such
                     requirements are better addressed through the manipulation of a renderable environment, which
                     can be
                     explicitly controlled via logical commands (<i>e.g., code</i>). In this work, we propose
                     <b>Code2Video</b>, a
-                    codecentric agent framework for generating educational videos via executable Python code. The
+                    code-centric agent framework for generating educational videos via executable Python code. The
                     framework
                     comprises three collaborative agents: <i>(i) Planner</i>, which structures lecture content into
                     temporally
@@ -885,9 +959,9 @@
                     instructions into executable Python codes while incorporating scope-guided auto-fix to enhance
                     efficiency; and <i>(iii) Critic</i>, which leverages vision-language models (VLM) with anchor
                     visual
-                    prompts to refine spatial layout and ensure clarity. To support systemati evaluation, we build
+                    prompts to refine spatial layout and ensure clarity. To support systematic evaluation, we build
                     <b>MMMC</b>,
-                    a benchmark of professionally produced, long-form, disciplinespecific educational videos. We
+                    a benchmark of professionally produced, long-form, discipline-specific educational videos. We
                     evaluate
                     MMMC across diverse dimensions, including VLM-as-a-Judge aesthetic scores, code efficiency, and
                     particularly, <b>TeachQuiz</b>, a novel end-to-end knowledge transfer measured by a VLM's
@@ -899,7 +973,7 @@
             </div>
         </div>
 
-        <div class="album py-5 bg-body-tertiary text-dark">
+        <div class="album py-5 bg-light text-dark">
             <div class="container col-lg-8 mx-auto">
 
                 <h1>Method</h1>
@@ -923,7 +997,26 @@
             </div>
         </div>
 
-
+        <section class="list-band" id="awesome" aria-labelledby="awesome-title">
+            <div>
+                <div>
+                    <h2 id="awesome-title">Awesome Code2Video</h2>
+                    <p>A hand-picked list for anyone who makes video by writing code, or studies how models do it. Each entry says in one line what it is for.</p>
+                    <ul>
+                        <!-- teaser:start -->
+<li><a href="./awesome.html#papers"><b>61</b> Papers</a></li>
+<li><a href="./awesome.html#benchmarks"><b>19</b> Benchmarks</a></li>
+<li><a href="./awesome.html#engines"><b>23</b> Engines</a></li>
+<li><a href="./awesome.html#agents"><b>9</b> Agents and skills</a></li>
+<li><a href="./awesome.html#voice"><b>4</b> Voice and type</a></li>
+<li><a href="./awesome.html#learn"><b>11</b> Learn and look</a></li>
+<!-- teaser:end -->
+                    </ul>
+                    <a class="go" href="./awesome.html">Open the list</a>
+                </div>
+                <canvas id="teaser-curve" aria-hidden="true"></canvas>
+            </div>
+        </section>
 
     </main>
 
@@ -1012,6 +1105,8 @@
     </script> -->
 
     <script src="./assets/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/hilbert.js"></script>
+    <script src="./assets/js/films.js"></script>
 
 </body>
 

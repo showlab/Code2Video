@@ -1,0 +1,199 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:03.068
+e^(πi) = −1.
+
+2
+00:00:03.588 --> 00:00:07.677
+A number about growth, a number about
+circles, and the square root of
+
+3
+00:00:07.697 --> 00:00:12.025
+negative one. Why should these three
+have anything to do with each other?
+
+4
+00:00:18.445 --> 00:00:22.818
+Don't try to multiply e by itself
+an imaginary number of times.
+
+5
+00:00:22.838 --> 00:00:24.701
+Think about motion instead.
+
+6
+00:00:25.221 --> 00:00:30.304
+Put a point at one on the number line,
+and let e^t be its position at time
+
+7
+00:00:30.324 --> 00:00:30.442
+t.
+
+8
+00:00:30.962 --> 00:00:33.608
+This function has one special property.
+
+9
+00:00:33.628 --> 00:00:36.341
+Its velocity always equals its position.
+
+10
+00:00:36.861 --> 00:00:39.752
+So the farther out it
+gets, the faster it goes.
+
+11
+00:00:39.772 --> 00:00:41.424
+That is exponential growth.
+
+12
+00:00:42.244 --> 00:00:46.543
+Put a two in the exponent, and the
+velocity is always twice the position.
+
+13
+00:00:47.263 --> 00:00:51.400
+Put in a negative one, and the
+velocity points back toward zero.
+
+14
+00:00:51.420 --> 00:00:53.543
+The point slows down, and decays.
+
+15
+00:00:54.063 --> 00:00:56.728
+So the number in the exponent has one job.
+
+16
+00:00:56.748 --> 00:00:59.286
+It turns the position into the velocity.
+
+17
+00:01:00.906 --> 00:01:05.539
+Now put i in the exponent. The
+velocity must be i times the position.
+
+18
+00:01:06.059 --> 00:01:09.543
+And multiplying by i turns
+an arrow by ninety degrees.
+
+19
+00:01:10.063 --> 00:01:14.394
+So the point has to leave the number
+line, and step into the complex plane.
+
+20
+00:01:14.914 --> 00:01:17.963
+It starts at one, with a
+velocity pointing straight up.
+
+21
+00:01:18.483 --> 00:01:23.342
+As it moves, its position turns, so
+its velocity turns too, always at a
+
+22
+00:01:23.362 --> 00:01:24.167
+right angle.
+
+23
+00:01:24.687 --> 00:01:29.594
+Only one motion does that. A circle
+of radius one, at a speed of exactly
+
+24
+00:01:29.614 --> 00:01:29.868
+one.
+
+25
+00:01:31.988 --> 00:01:37.261
+So e^(it) is simply the place you reach
+after walking a distance t around
+
+26
+00:01:37.281 --> 00:01:38.131
+this circle.
+
+27
+00:01:38.651 --> 00:01:42.563
+The distance halfway around is pi.
+And where does that leave you?
+
+28
+00:01:42.583 --> 00:01:43.531
+At negative one.
+
+29
+00:01:43.951 --> 00:01:46.219
+e^(πi) = −1.
+
+30
+00:01:48.739 --> 00:01:53.282
+Stop at any other angle, and the
+horizontal part is the cosine, and the
+
+31
+00:01:53.302 --> 00:01:54.953
+vertical part is the sine.
+
+32
+00:01:55.473 --> 00:01:56.908
+That is Euler's formula.
+
+33
+00:01:57.528 --> 00:02:02.476
+Let time run along a third axis, and
+the circle stretches into a helix.
+
+34
+00:02:02.496 --> 00:02:05.134
+Seen from the side, it is a sine wave.
+
+35
+00:02:05.154 --> 00:02:07.373
+Seen from above, it is a cosine.
+
+36
+00:02:09.493 --> 00:02:12.517
+We can check this in a
+completely different way.
+
+37
+00:02:12.537 --> 00:02:15.054
+The exponential is also an infinite sum.
+
+38
+00:02:15.574 --> 00:02:20.424
+Put in pi times i, and every term
+becomes an arrow, turned ninety degrees
+
+39
+00:02:20.444 --> 00:02:21.758
+from the one before.
+
+40
+00:02:22.278 --> 00:02:26.838
+Now lay them tip to tail. They swing
+out wide, then they shrink and curl
+
+41
+00:02:26.858 --> 00:02:29.510
+inward, and they close in on negative one.
+
+42
+00:02:32.030 --> 00:02:34.926
+So the famous equation
+is not a coincidence.
+
+43
+00:02:34.946 --> 00:02:39.963
+It says that if you keep turning as you
+go, for a distance of pi, you end up
+
+44
+00:02:39.983 --> 00:02:41.686
+exactly on the other side.

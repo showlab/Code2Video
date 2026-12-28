@@ -1,0 +1,190 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:04.665
+Ask a large language model a question,
+and it writes you an answer.
+
+2
+00:00:05.185 --> 00:00:08.331
+But inside, it does just
+one thing, over and over.
+
+3
+00:00:08.351 --> 00:00:10.103
+It predicts what comes next.
+
+4
+00:00:16.323 --> 00:00:20.727
+Here is an unfinished sentence. The
+model doesn't reply with a single
+
+5
+00:00:20.747 --> 00:00:24.189
+answer. It gives a probability
+to every word it knows.
+
+6
+00:00:24.709 --> 00:00:30.336
+These numbers are real. They come
+from GPT-2, a small model from 2019.
+
+7
+00:00:30.856 --> 00:00:34.262
+Pick one word, add it to the
+text, and run the model again.
+
+8
+00:00:34.782 --> 00:00:38.665
+That loop, one word at a time, is
+how every answer gets written.
+
+9
+00:00:41.385 --> 00:00:46.146
+The first step is to cut the text into
+tokens, which are words, or pieces of
+
+10
+00:00:46.166 --> 00:00:46.524
+words.
+
+11
+00:00:47.044 --> 00:00:50.985
+Each token is turned into a long
+list of numbers, called a vector.
+
+12
+00:00:51.505 --> 00:00:54.416
+You can think of a vector
+as a place in space.
+
+13
+00:00:54.436 --> 00:00:58.750
+During training, tokens with related
+meanings end up close together.
+
+14
+00:01:01.870 --> 00:01:03.948
+But a word alone doesn't say enough.
+
+15
+00:01:03.968 --> 00:01:07.620
+What does bank mean? The side of
+a river, or a place for money?
+
+16
+00:01:08.140 --> 00:01:12.165
+The answer is in the other words.
+So the vectors have to exchange
+
+17
+00:01:12.185 --> 00:01:15.089
+information, and that
+step is called attention.
+
+18
+00:01:15.609 --> 00:01:20.329
+Every token looks back at the tokens
+before it, and decides how much each
+
+19
+00:01:20.349 --> 00:01:24.029
+one matters. Here, bank pays
+the most attention to river.
+
+20
+00:01:24.549 --> 00:01:28.090
+Then it takes in some of what it
+finds, and its vector moves toward the
+
+21
+00:01:28.110 --> 00:01:28.792
+right meaning.
+
+22
+00:01:33.312 --> 00:01:37.379
+After that, each vector passes through
+a small network of its own, where
+
+23
+00:01:37.399 --> 00:01:40.160
+much of the model's knowledge
+seems to be stored.
+
+24
+00:01:40.680 --> 00:01:44.205
+Then attention again, then the
+network again, through many layers.
+
+25
+00:01:44.725 --> 00:01:49.080
+At the end, the last vector has gathered
+what it needs from the whole text.
+
+26
+00:01:49.100 --> 00:01:52.872
+From it, the model reads off the
+probabilities for the next word.
+
+27
+00:01:54.792 --> 00:01:57.199
+Nobody writes these numbers by hand.
+
+28
+00:01:57.219 --> 00:02:02.121
+At first, every parameter of the model
+is random, and so are its guesses.
+
+29
+00:02:02.641 --> 00:02:05.469
+So show it real text,
+and hide the next word.
+
+30
+00:02:05.489 --> 00:02:10.214
+Compare its guess with the truth, then
+nudge every parameter a tiny bit, to
+
+31
+00:02:10.234 --> 00:02:12.176
+make the true word more likely.
+
+32
+00:02:12.696 --> 00:02:17.186
+Repeat this over billions of words,
+or trillions, and the guesses become
+
+33
+00:02:17.206 --> 00:02:18.188
+remarkably good.
+
+34
+00:02:18.808 --> 00:02:22.139
+GPT-2 small has 124 million parameters.
+
+35
+00:02:22.159 --> 00:02:27.293
+The largest models today have
+hundreds of billions, or more.
+
+36
+00:02:27.713 --> 00:02:32.536
+Further training, guided by human
+feedback, then turns a text predictor into
+
+37
+00:02:32.556 --> 00:02:33.811
+a helpful assistant.
+
+38
+00:02:35.531 --> 00:02:38.346
+Nobody programmed in the rules of grammar.
+
+39
+00:02:38.366 --> 00:02:42.126
+It all grows out of one
+question, asked again and again.
+
+40
+00:02:42.146 --> 00:02:43.206
+What comes next?

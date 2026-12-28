@@ -1,0 +1,218 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:03.215
+Here is a tower of discs, and three pegs.
+
+2
+00:00:03.735 --> 00:00:06.523
+The goal is to move the
+whole tower to the far peg.
+
+3
+00:00:07.043 --> 00:00:09.302
+You may move only one disc at a time.
+
+4
+00:00:09.322 --> 00:00:12.320
+And a larger disc may never
+sit on a smaller one.
+
+5
+00:00:19.340 --> 00:00:21.723
+With one disc, it takes a single move.
+
+6
+00:00:22.243 --> 00:00:26.880
+With two discs, it takes three. The
+small one steps aside, the large one
+
+7
+00:00:26.900 --> 00:00:29.468
+crosses, and the small one lands on top.
+
+8
+00:00:30.088 --> 00:00:34.767
+With three discs, it takes seven moves,
+and it already begins to feel like a
+
+9
+00:00:34.787 --> 00:00:35.076
+maze.
+
+10
+00:00:37.796 --> 00:00:41.310
+So stop watching the small
+discs. Look at the largest one.
+
+11
+00:00:41.830 --> 00:00:44.720
+It cannot move while
+anything is sitting on it.
+
+12
+00:00:44.740 --> 00:00:47.630
+And it cannot land unless
+the far peg is empty.
+
+13
+00:00:48.150 --> 00:00:52.630
+That leaves only one possibility. Every
+other disc must be waiting on the
+
+14
+00:00:52.650 --> 00:00:53.308
+middle peg.
+
+15
+00:00:53.728 --> 00:00:58.069
+So the plan has three steps. Move
+the smaller tower out of the way.
+
+16
+00:00:58.089 --> 00:01:02.626
+Move the largest disc, once. Then
+bring the smaller tower back on top.
+
+17
+00:01:03.146 --> 00:01:05.322
+And how do we move the smaller tower?
+
+18
+00:01:05.342 --> 00:01:07.994
+That is the same puzzle,
+with one disc fewer.
+
+19
+00:01:09.714 --> 00:01:12.666
+Let T of n be the number
+of moves for n discs.
+
+20
+00:01:13.186 --> 00:01:17.344
+We move the smaller tower, then one
+disc, then the smaller tower again.
+
+21
+00:01:17.864 --> 00:01:22.306
+So starting from one, the counts are
+one, three, seven, fifteen, thirty-one.
+
+22
+00:01:22.826 --> 00:01:25.177
+Each count is one less
+than a power of two.
+
+23
+00:01:25.697 --> 00:01:28.300
+T of n equals two to the n, minus one.
+
+24
+00:01:28.320 --> 00:01:33.270
+And because the largest disc left us
+no other choice, nothing shorter is
+
+25
+00:01:33.290 --> 00:01:33.892
+possible.
+
+26
+00:01:35.812 --> 00:01:38.108
+There is a pattern hiding in these moves.
+
+27
+00:01:38.128 --> 00:01:39.295
+Count them in binary.
+
+28
+00:01:39.815 --> 00:01:44.572
+At every step, exactly one digit turns
+from zero to one, and that digit
+
+29
+00:01:44.592 --> 00:01:46.120
+names the disc to move.
+
+30
+00:01:46.640 --> 00:01:49.025
+The last digit is the smallest disc.
+
+31
+00:01:49.045 --> 00:01:51.897
+The next digit is the
+next disc, and so on.
+
+32
+00:01:52.417 --> 00:01:56.187
+So you can just keep counting, and
+the counter will solve the puzzle for
+
+33
+00:01:56.207 --> 00:01:56.398
+you.
+
+34
+00:02:02.118 --> 00:02:04.529
+Now let's draw the whole puzzle at once.
+
+35
+00:02:04.549 --> 00:02:08.905
+Every legal position becomes a point,
+and two points are joined when one
+
+36
+00:02:08.925 --> 00:02:10.060
+move connects them.
+
+37
+00:02:10.580 --> 00:02:15.295
+One disc gives a triangle. Two discs
+give three triangles, joined at the
+
+38
+00:02:15.315 --> 00:02:18.385
+corners. Three discs give
+three copies of that.
+
+39
+00:02:18.905 --> 00:02:22.636
+Keep adding discs, and the map
+becomes a Sierpinski triangle.
+
+40
+00:02:23.156 --> 00:02:26.015
+The shortest solution is
+simply one straight side.
+
+41
+00:02:28.135 --> 00:02:33.050
+In the old legend, the tower has sixty-four
+golden discs, and monks move one
+
+42
+00:02:33.070 --> 00:02:33.894
+every second.
+
+43
+00:02:34.414 --> 00:02:38.754
+Two to the sixty-fourth, minus
+one, seconds is about five hundred
+
+44
+00:02:38.774 --> 00:02:43.517
+eighty-five billion years. That is
+more than forty times the age of the
+
+45
+00:02:43.537 --> 00:02:44.121
+universe.
+
+46
+00:02:46.041 --> 00:02:48.870
+The puzzle looks hard
+when we watch every move.
+
+47
+00:02:48.890 --> 00:02:53.053
+It becomes simple once we see a
+smaller copy of the puzzle inside it.

@@ -1,0 +1,164 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.074
+A matrix moves space. Grid lines stay
+straight, parallel, and evenly spaced.
+
+2
+00:00:06.594 --> 00:00:09.595
+Some matrices stretch the
+plane. Others squeeze it.
+
+3
+00:00:10.115 --> 00:00:12.269
+By how much? One number tells you.
+
+4
+00:00:18.289 --> 00:00:20.063
+Start with a square of area one.
+
+5
+00:00:20.583 --> 00:00:24.670
+This matrix makes it three times
+as wide, and twice as tall.
+
+6
+00:00:24.690 --> 00:00:27.956
+The area becomes six, so
+the determinant is six.
+
+7
+00:00:28.676 --> 00:00:33.392
+This one slides the top sideways. The
+square leans over, but its base and
+
+8
+00:00:33.412 --> 00:00:38.193
+its height have not changed. So the
+area is still one, and the determinant
+
+9
+00:00:38.213 --> 00:00:38.648
+is one.
+
+10
+00:00:39.368 --> 00:00:42.292
+And there is nothing special
+about that one square.
+
+11
+00:00:42.312 --> 00:00:45.410
+Every square of the grid is
+scaled by the same factor.
+
+12
+00:00:45.930 --> 00:00:50.191
+Any shape can be filled with tiny
+squares, so the area of any shape is
+
+13
+00:00:50.211 --> 00:00:51.782
+scaled by the determinant.
+
+14
+00:00:53.502 --> 00:00:57.253
+The columns of the matrix tell us
+where the two unit arrows land.
+
+15
+00:00:57.773 --> 00:01:02.629
+Put the parallelogram inside a
+box, a + b wide, and c + d tall.
+
+16
+00:01:03.149 --> 00:01:06.315
+Cut away two triangles,
+with total area ac.
+
+17
+00:01:06.335 --> 00:01:11.355
+Two more, with total area bd. And
+two rectangles, each with area bc.
+
+18
+00:01:11.875 --> 00:01:14.599
+What remains is exactly ad − bc.
+
+19
+00:01:17.119 --> 00:01:21.904
+Now let the two arrows line up. The
+square loses all of its area, and the
+
+20
+00:01:21.924 --> 00:01:24.668
+whole plane is pressed onto a single line.
+
+21
+00:01:24.688 --> 00:01:26.248
+The determinant is zero.
+
+22
+00:01:26.768 --> 00:01:31.033
+Many points land in the same place,
+so the move can't be undone.
+
+23
+00:01:31.053 --> 00:01:32.840
+This matrix has no inverse.
+
+24
+00:01:34.560 --> 00:01:38.848
+Keep going, push one arrow past the
+other, and the determinant becomes
+
+25
+00:01:38.868 --> 00:01:39.402
+negative.
+
+26
+00:01:39.922 --> 00:01:44.446
+An area can't be negative. The sign
+tells us something else: the plane has
+
+27
+00:01:44.466 --> 00:01:46.903
+been turned over, like a sheet of paper.
+
+28
+00:01:47.423 --> 00:01:50.746
+The size gives the scaling,
+and the sign records the flip.
+
+29
+00:01:52.466 --> 00:01:56.397
+In three dimensions, the story
+is the same, with volume.
+
+30
+00:01:56.417 --> 00:02:01.759
+A unit cube becomes a slanted box, and
+the determinant is the volume of that
+
+31
+00:02:01.779 --> 00:02:02.041
+box.
+
+32
+00:02:04.361 --> 00:02:09.290
+And if you do one transformation after
+another, the first scales area by one
+
+33
+00:02:09.310 --> 00:02:13.458
+factor, the second by another,
+and so the determinants multiply.
+
+34
+00:02:15.578 --> 00:02:19.587
+So the next time you see a determinant,
+don't start with the formula.
+
+35
+00:02:19.607 --> 00:02:21.748
+Ask what happens to one small square.
