@@ -38,7 +38,7 @@
       b.type = 'button'; time.textContent = `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
       b.append(time, name); li.append(b);
       // a hair after the cut, so that the first frame shown is already the new chapter
-      b.addEventListener('click', () => { video.currentTime = t && t + .05; start(); });
+      b.addEventListener('click', () => { video.currentTime = t && t + .05; start(); mark(); });
       return li;
     }));
     document.querySelectorAll('.reel a').forEach(a => a.hash === `#${id}` ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
@@ -51,7 +51,7 @@
       if (on && t >= a && t < z || on && i === chapters.length - 1 && t >= z) { b.setAttribute('aria-current', 'true'); b.style.setProperty('--p', Math.min(1, (t - a) / (z - a))); } else b.removeAttribute('aria-current');
     });
   };
-  ['timeupdate', 'seeked', 'play'].forEach(e => video.addEventListener(e, mark));
+  ['timeupdate', 'seeking', 'seeked', 'play'].forEach(e => video.addEventListener(e, mark));
   $('.screen .play').addEventListener('click', start);
 
   document.querySelectorAll('.reel a').forEach(a => a.addEventListener('click', e => {
