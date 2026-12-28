@@ -15,7 +15,7 @@
     <link rel="canonical" href="https://showlab.github.io/Code2Video/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Code2Video: A Code-centric Paradigm for Educational Video Generation">
-    <meta property="og:description" content="Teaching videos made by writing code. With six new films and a list of resources for making video with code.">
+    <meta property="og:description" content="Teaching videos made by writing code. See how far they have come since 2025, and a list of resources for making video with code.">
     <meta property="og:url" content="https://showlab.github.io/Code2Video/">
     <meta property="og:image" content="https://showlab.github.io/Code2Video/assets/films/card.jpg">
     <meta name="twitter:card" content="summary_large_image">
@@ -194,6 +194,9 @@
                     <a href="./awesome.html" class="btn btn-outline-light">
                         Awesome list
                     </a>
+                    <a href="#then-and-now" class="btn btn-outline-light">
+                        Then and now
+                    </a>
                     <a href="#films" class="btn btn-light">
                         New films
                     </a>
@@ -299,9 +302,55 @@
         </section>
 
 
+        <section class="then" id="then-and-now" aria-labelledby="then-title">
+            <div class="intro">
+                <h2 id="then-title">The same lessons, then and now</h2>
+                <p>In October 2025, Code2Video was the first paper on arXiv to carry that name. Its agents turned a topic into a whole lesson by writing code. Here are their videos beside the films we made in December 2026.</p>
+            </div>
+
+            <div class="tabs" role="group" aria-label="Choose a lesson">
+                <button type="button" data-id="hanoi" data-idea="Counting in binary solves the puzzle" aria-pressed="true">The Tower of Hanoi</button>
+                <button type="button" data-id="euler" data-idea="Half a turn leads to −1" aria-pressed="false">Euler’s Formula</button>
+                <button type="button" data-id="curves" data-idea="The curve gets finer step by step" aria-pressed="false">Space-filling Curves</button>
+                <button type="button" data-id="llm" data-idea="Attention links one word to the others" aria-pressed="false">Large Language Models</button>
+                <button type="button" data-id="determinant" data-idea="A matrix scales area" aria-pressed="false">The Determinant</button>
+                <button type="button" data-id="fourier" data-idea="Simple waves add up to a square wave" aria-pressed="false">Pure Fourier Series</button>
+            </div>
+            <div class="pair">
+                <figure>
+                    <div class="view"><video id="then-video" muted loop playsinline preload="none" poster="./assets/then-now/hanoi-2025.webp" aria-label="The Tower of Hanoi, October 2025"></video></div>
+                    <figcaption><b>October 2025</b> Code2Video agents, writing Manim</figcaption>
+                </figure>
+                <figure>
+                    <div class="view"><video id="now-video" muted loop playsinline preload="none" poster="./assets/then-now/hanoi-2026.webp" aria-label="The Tower of Hanoi, December 2026"></video></div>
+                    <figcaption><b>December 2026</b> Claude Opus 5.6, writing Canvas and Three.js</figcaption>
+                </figure>
+            </div>
+            <p class="idea"><span>Both clips explain the same idea: <b id="then-idea">counting in binary solves the puzzle</b>.</span> <a id="then-film" href="#hanoi">Watch the full film</a></p>
+
+            <div class="growth">
+                <div class="words">
+                    <h3>An early step in a field that now moves fast</h3>
+                    <p>Each dot is a paper or a benchmark in <a href="./awesome.html">our list</a>: <b><!-- before:start -->16<!-- before:end --></b> came before Code2Video and <b><!-- after:start -->62<!-- after:end --></b> after it. The list is our own selection, not a full count.</p>
+                    <p>Others now use the name for the whole approach: the <a href="https://www.heygen.com/research/introducing-code2video-benchmark">HeyGen Code2Video Benchmark</a>, <a href="https://arxiv.org/abs/2610.28416">Code2Video-Compass</a>, the open model <a href="https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video">SenseNova 6.8 Code2Video</a> and <a href="https://arxiv.org/abs/2611.26595">Coda-DaVinci</a>.</p>
+                </div>
+                <div class="chart">
+                    <p class="key"><span class="before">before</span><span class="ours">Code2Video</span><span class="after">after</span></p>
+                    <ol id="growth-dots"><!-- growth:start --><li><div class="dots"><a class="before" href="https://arxiv.org/abs/2308.04703" data-t="Data Player, Aug 2023" aria-label="Data Player, Aug 2023"></a><a class="before" href="https://arxiv.org/abs/2311.12631" data-t="GPT4Motion, Nov 2023" aria-label="GPT4Motion, Nov 2023"></a></div><b>2</b><span>late 2023</span></li>
+<li><div class="dots"><a class="before" href="https://arxiv.org/abs/2402.06071" data-t="Keyframer, Feb 2024" aria-label="Keyframer, Feb 2024"></a><a class="before" href="https://arxiv.org/abs/2403.01248" data-t="SceneCraft, Mar 2024" aria-label="SceneCraft, Mar 2024"></a><a class="before" href="https://arxiv.org/abs/2405.07065" data-t="LogoMotion, May 2024" aria-label="LogoMotion, May 2024"></a></div><b>3</b><span>early 2024</span></li>
+<li><div class="dots"><a class="before" href="https://arxiv.org/abs/2408.10453" data-t="Kubrick, Aug 2024" aria-label="Kubrick, Aug 2024"></a><a class="before" href="https://arxiv.org/abs/2411.18644" data-t="Scene Co-pilot, Nov 2024" aria-label="Scene Co-pilot, Nov 2024"></a></div><b>2</b><span>late 2024</span></li>
+<li><div class="dots"><a class="before" href="https://arxiv.org/abs/2501.12909" data-t="FilmAgent, Jan 2025" aria-label="FilmAgent, Jan 2025"></a><a class="before" href="https://arxiv.org/abs/2502.13372" data-t="MoVer, Feb 2025" aria-label="MoVer, Feb 2025"></a><a class="before" href="https://arxiv.org/abs/2502.19400" data-t="TheoremExplainAgent, Feb 2025" aria-label="TheoremExplainAgent, Feb 2025"></a><a class="before" href="https://arxiv.org/abs/2504.01786" data-t="BlenderGym, Apr 2025" aria-label="BlenderGym, Apr 2025"></a><a class="before" href="https://arxiv.org/abs/2504.02361" data-t="MG-Gen, Apr 2025" aria-label="MG-Gen, Apr 2025"></a><a class="before" href="https://arxiv.org/abs/2505.14948" data-t="ProgGen, May 2025" aria-label="ProgGen, May 2025"></a></div><b>6</b><span>early 2025</span></li>
+<li><div class="dots"><a class="before" href="https://arxiv.org/abs/2507.04036" data-t="PresentAgent, Jul 2025" aria-label="PresentAgent, Jul 2025"></a><a class="before" href="https://arxiv.org/abs/2507.14306" data-t="Manimator, Jul 2025" aria-label="Manimator, Jul 2025"></a><a class="before" href="https://arxiv.org/abs/2508.09632" data-t="Preacher, Aug 2025" aria-label="Preacher, Aug 2025"></a><a class="ours" href="https://arxiv.org/abs/2510.01174" data-t="Code2Video, Oct 2025" aria-label="Code2Video, Oct 2025"><i>Code2Video, October 2025</i></a><a class="after" href="https://arxiv.org/abs/2510.05096" data-t="Paper2Video, Oct 2025" aria-label="Paper2Video, Oct 2025"></a><a class="after" href="https://arxiv.org/abs/2512.04221" data-t="MoReGen, Dec 2025" aria-label="MoReGen, Dec 2025"></a><a class="after" href="https://arxiv.org/abs/2512.14336" data-t="Vector Prism, Dec 2025" aria-label="Vector Prism, Dec 2025"></a><a class="after" href="https://arxiv.org/abs/2601.04204" data-t="TeachMaster, Dec 2025" aria-label="TeachMaster, Dec 2025"></a></div><b>8</b><span>late 2025</span></li>
+<li><div class="dots"><a class="after" href="https://arxiv.org/abs/2601.11109" data-t="VIGA, Jan 2026" aria-label="VIGA, Jan 2026"></a><a class="after" href="https://arxiv.org/abs/2601.13453" data-t="PhysicsSolutionAgent, Jan 2026" aria-label="PhysicsSolutionAgent, Jan 2026"></a><a class="after" href="https://arxiv.org/abs/2602.11757" data-t="Code2Worlds, Feb 2026" aria-label="Code2Worlds, Feb 2026"></a><a class="after" href="https://arxiv.org/abs/2602.11790" data-t="LASEV, Feb 2026" aria-label="LASEV, Feb 2026"></a><a class="after" href="https://arxiv.org/abs/2602.13294" data-t="VisPhyWorld, Feb 2026" aria-label="VisPhyWorld, Feb 2026"></a><a class="after" href="https://arxiv.org/abs/2603.02138" data-t="OmniLottie, Mar 2026" aria-label="OmniLottie, Mar 2026"></a><a class="after" href="https://arxiv.org/abs/2603.13251" data-t="ManiBench, Feb 2026" aria-label="ManiBench, Feb 2026"></a><a class="after" href="https://arxiv.org/abs/2604.05266" data-t="LLM2Manim, Apr 2026" aria-label="LLM2Manim, Apr 2026"></a><a class="after" href="https://arxiv.org/abs/2604.11792" data-t="LottieGPT, Apr 2026" aria-label="LottieGPT, Apr 2026"></a><a class="after" href="https://arxiv.org/abs/2604.18364" data-t="ManimTrainer, Apr 2026" aria-label="ManimTrainer, Apr 2026"></a><a class="after" href="https://arxiv.org/abs/2604.25220" data-t="DataReel, Apr 2026" aria-label="DataReel, Apr 2026"></a><a class="after" href="https://arxiv.org/abs/2605.01517" data-t="VAnim, May 2026" aria-label="VAnim, May 2026"></a><a class="after" href="https://arxiv.org/abs/2605.12159" data-t="ALGOGEN, May 2026" aria-label="ALGOGEN, May 2026"></a><a class="after" href="https://arxiv.org/abs/2605.15585" data-t="OmniManim, May 2026" aria-label="OmniManim, May 2026"></a><a class="after" href="https://arxiv.org/abs/2605.16295" data-t="ANVIL, Apr 2026" aria-label="ANVIL, Apr 2026"></a><a class="after" href="https://arxiv.org/abs/2605.19382" data-t="PRISM, May 2026" aria-label="PRISM, May 2026"></a><a class="after" href="https://arxiv.org/abs/2605.30174" data-t="LiveSVG, May 2026" aria-label="LiveSVG, May 2026"></a><a class="after" href="https://arxiv.org/abs/2606.01538" data-t="MPMWorlds, Jun 2026" aria-label="MPMWorlds, Jun 2026"></a><a class="after" href="https://arxiv.org/abs/2606.28593" data-t="Animation2Code, Jun 2026" aria-label="Animation2Code, Jun 2026"></a><a class="after" href="https://arxiv.org/abs/2606.30296" data-t="ManimAgent, Jun 2026" aria-label="ManimAgent, Jun 2026"></a></div><b>20</b><span>early 2026</span></li>
+<li><div class="dots"><a class="after" href="https://arxiv.org/abs/2607.01766" data-t="SimWorlds, Jul 2026" aria-label="SimWorlds, Jul 2026"></a><a class="after" href="https://arxiv.org/abs/2607.18116" data-t="SGA, Jul 2026" aria-label="SGA, Jul 2026"></a><a class="after" href="https://arxiv.org/abs/2607.27380" data-t="VideoCoCo, Jul 2026" aria-label="VideoCoCo, Jul 2026"></a><a class="after" href="https://www.heygen.com/research/introducing-code2video-benchmark" data-t="HeyGen Code2Video Benchmark, Sep 2026" aria-label="HeyGen Code2Video Benchmark, Sep 2026"></a><a class="after" href="https://arxiv.org/abs/2609.24083" data-t="PIVOT, Sep 2026" aria-label="PIVOT, Sep 2026"></a><a class="after" href="https://arxiv.org/abs/2609.33403" data-t="DataMagic, Sep 2026" aria-label="DataMagic, Sep 2026"></a><a class="after" href="https://arxiv.org/abs/2610.02205" data-t="PROWBench, Oct 2026" aria-label="PROWBench, Oct 2026"></a><a class="after" href="https://arxiv.org/abs/2610.14495" data-t="Reels-RSI, Oct 2026" aria-label="Reels-RSI, Oct 2026"></a><a class="after" href="https://arxiv.org/abs/2610.28416" data-t="Code2Video-Compass, Oct 2026" aria-label="Code2Video-Compass, Oct 2026"></a><a class="after" href="https://arxiv.org/abs/2610.35864" data-t="VibeVideoBench, Oct 2026" aria-label="VibeVideoBench, Oct 2026"></a><a class="after" href="https://arxiv.org/abs/2610.37341" data-t="CodeCap-Bench, Oct 2026" aria-label="CodeCap-Bench, Oct 2026"></a><a class="after" href="https://arxiv.org/abs/2610.40191" data-t="Video Generation Meets Agent Harness, Oct 2026" aria-label="Video Generation Meets Agent Harness, Oct 2026"></a><a class="after" href="https://arxiv.org/abs/2611.08294" data-t="ManimCode, Nov 2026" aria-label="ManimCode, Nov 2026"></a><a class="after" href="https://arxiv.org/abs/2611.09769" data-t="AnimWeb-Bench, Nov 2026" aria-label="AnimWeb-Bench, Nov 2026"></a><a class="after" href="https://arxiv.org/abs/2611.09894" data-t="Video-Coder, Nov 2026" aria-label="Video-Coder, Nov 2026"></a><a class="after" href="https://arxiv.org/abs/2611.10592" data-t="MotionGraphicsBench, Nov 2026" aria-label="MotionGraphicsBench, Nov 2026"></a><a class="after" href="https://arxiv.org/abs/2611.12411" data-t="PhysOPSD, Nov 2026" aria-label="PhysOPSD, Nov 2026"></a><a class="after" href="https://arxiv.org/abs/2611.15789" data-t="VibePrevisBench, Nov 2026" aria-label="VibePrevisBench, Nov 2026"></a><a class="after" href="https://arxiv.org/abs/2611.16217" data-t="WorldDraft, Nov 2026" aria-label="WorldDraft, Nov 2026"></a><a class="after" href="https://arxiv.org/abs/2611.22464" data-t="MAVE, Nov 2026" aria-label="MAVE, Nov 2026"></a><a class="after" href="https://arxiv.org/abs/2611.22967" data-t="CodeReel, Nov 2026" aria-label="CodeReel, Nov 2026"></a><a class="after" href="https://arxiv.org/abs/2611.26595" data-t="Coda-DaVinci, Nov 2026" aria-label="Coda-DaVinci, Nov 2026"></a><a class="after" href="https://arxiv.org/abs/2611.34237" data-t="VibeVideoAgent, Nov 2026" aria-label="VibeVideoAgent, Nov 2026"></a><a class="after" href="https://arxiv.org/abs/2611.36565" data-t="ReelCodeBench, Nov 2026" aria-label="ReelCodeBench, Nov 2026"></a><a class="after" href="https://arxiv.org/abs/2611.38151" data-t="VideoRSI, Nov 2026" aria-label="VideoRSI, Nov 2026"></a><a class="after" href="https://arxiv.org/abs/2611.39699" data-t="CineCoder, Nov 2026" aria-label="CineCoder, Nov 2026"></a><a class="after" href="https://arxiv.org/abs/2611.39988" data-t="FrontierVideo, Nov 2026" aria-label="FrontierVideo, Nov 2026"></a><a class="after" href="https://arxiv.org/abs/2611.40472" data-t="EcoVid, Nov 2026" aria-label="EcoVid, Nov 2026"></a><a class="after" href="https://arxiv.org/abs/2611.41298" data-t="AVCodeEdit, Nov 2026" aria-label="AVCodeEdit, Nov 2026"></a><a class="after" href="https://arxiv.org/abs/2612.02018" data-t="PrevisWorld, Dec 2026" aria-label="PrevisWorld, Dec 2026"></a><a class="after" href="https://arxiv.org/abs/2612.02428" data-t="Video Models as Generative Renderers, Dec 2026" aria-label="Video Models as Generative Renderers, Dec 2026"></a><a class="after" href="https://arxiv.org/abs/2612.11425" data-t="Code2LiveDeck, Dec 2026" aria-label="Code2LiveDeck, Dec 2026"></a><a class="after" href="https://arxiv.org/abs/2612.22347" data-t="Code-as-VAE, Dec 2026" aria-label="Code-as-VAE, Dec 2026"></a><a class="after" href="https://arxiv.org/abs/2612.25832" data-t="WorldMax, Dec 2026" aria-label="WorldMax, Dec 2026"></a><a class="after" href="https://arxiv.org/abs/2612.32296" data-t="The Evidence Is Not in the Pixels, Nov 2026" aria-label="The Evidence Is Not in the Pixels, Nov 2026"></a><a class="after" href="https://arxiv.org/abs/2612.33372" data-t="FrontierAnimation, Dec 2026" aria-label="FrontierAnimation, Dec 2026"></a><a class="after" href="https://arxiv.org/abs/2612.34255" data-t="VS-Code Bench, Dec 2026" aria-label="VS-Code Bench, Dec 2026"></a><a class="after" href="https://arxiv.org/abs/2612.41084" data-t="World2Code, Dec 2026" aria-label="World2Code, Dec 2026"></a></div><b>38</b><span>late 2026</span></li><!-- growth:end --></ol>
+                    <p class="tip" id="growth-tip" aria-hidden="true" hidden></p>
+                </div>
+            </div>
+        </section>
+
         <section class="films" id="films" aria-labelledby="films-title">
             <div class="intro">
-                <h2 id="films-title">Six short lessons, drawn entirely in code</h2>
+                <h2 id="films-title">Short lessons, drawn entirely in code</h2>
                 <p>Each film is a program that computes every frame, so shapes, formulas and timing are exact. No video model is used.</p>
             </div>
 
@@ -317,7 +366,7 @@
                 </div>
             </div>
 
-            <nav class="reel" aria-label="The six films">
+            <nav class="reel" aria-label="The films">
                 <a href="#hanoi"><img src="./assets/films/hanoi.webp" width="1600" height="900" loading="lazy" alt=""><b>The Tower of Hanoi</b><small>2:57</small></a>
                 <a href="#euler"><img src="./assets/films/euler.webp" width="1600" height="900" loading="lazy" alt=""><b>Euler’s Formula</b><small>2:45</small></a>
                 <a href="#curves"><img src="./assets/films/curves.webp" width="1600" height="900" loading="lazy" alt=""><b>Space-filling Curves</b><small>2:42</small></a>
@@ -1003,14 +1052,12 @@
                     <h2 id="awesome-title">Awesome Code2Video</h2>
                     <p>A hand-picked list for anyone who makes video by writing code, or studies how models do it. Each entry says in one line what it is for.</p>
                     <ul>
-                        <!-- teaser:start -->
-<li><a href="./awesome.html#papers"><b>61</b> Papers</a></li>
+                        <!-- teaser:start --><li><a href="./awesome.html#papers"><b>61</b> Papers</a></li>
 <li><a href="./awesome.html#benchmarks"><b>19</b> Benchmarks</a></li>
 <li><a href="./awesome.html#engines"><b>23</b> Engines</a></li>
 <li><a href="./awesome.html#agents"><b>9</b> Agents and skills</a></li>
 <li><a href="./awesome.html#voice"><b>4</b> Voice and type</a></li>
-<li><a href="./awesome.html#learn"><b>11</b> Learn and look</a></li>
-<!-- teaser:end -->
+<li><a href="./awesome.html#learn"><b>11</b> Learn and look</a></li><!-- teaser:end -->
                     </ul>
                     <a class="go" href="./awesome.html">Open the list</a>
                 </div>

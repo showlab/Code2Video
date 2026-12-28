@@ -9,11 +9,12 @@ const hilbert = n => {
     ...q.map(([x, y]) => [1 - y / 2, .5 - x / 2])];
 };
 
-const hue = k => `oklch(${.74 + .05 * Math.sin(k * 6.283)} .155 ${28 + k * 318})`;
+// the colours of the film; a little darker on a white page
+const hue = (k, light) => `oklch(${(light ? .64 : .74) + .05 * Math.sin(k * 6.283)} ${light ? .17 : .155} ${28 + k * 318})`;
 
 // Draws points (0..1, y up) in a box of a canvas, up to the share `to` of the way:
 // first the line in one stroke, then the colours on top of it, so no joints show.
-const drawCurve = (cx, pts, { x = 0, y = 0, w, h, width, to = 1 }) => {
+const drawCurve = (cx, pts, { x = 0, y = 0, w, h, width, to = 1, light = false }) => {
   const n = pts.length - 1, end = n * to, step = Math.max(1, Math.floor(n / 600));
   const at = i => {
     const a = Math.min(Math.floor(i), n - 1), u = i - a, [p, q] = [pts[a], pts[a + 1]];
@@ -27,7 +28,7 @@ const drawCurve = (cx, pts, { x = 0, y = 0, w, h, width, to = 1 }) => {
   cx.lineCap = cx.lineJoin = 'round'; cx.strokeStyle = '#fff'; cx.lineWidth = width;
   stroke(0, end);
   cx.globalCompositeOperation = 'source-atop'; cx.lineWidth = width * 1.5;
-  for (let i = 0; i < end; i += step) { cx.strokeStyle = hue((i + step / 2) / n); stroke(i, Math.min(i + step, end)); }
+  for (let i = 0; i < end; i += step) { cx.strokeStyle = hue((i + step / 2) / n, light); stroke(i, Math.min(i + step, end)); }
   cx.globalCompositeOperation = 'source-over';
 };
 

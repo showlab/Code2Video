@@ -65,7 +65,37 @@
   const fromHash = () => { const id = location.hash.slice(1); if (FILMS[id]) { select(id); box.scrollIntoView(); } };
   select('hanoi'); fromHash();
   addEventListener('hashchange', fromHash);
-  addEventListener('load', fromHash);
+  addEventListener('load', () => { fromHash(); document.fonts.ready.then(fromHash); });
+
+  // then and now: two silent clips of the same length, on the same idea
+  const pair = [$('#then-video'), $('#now-video')], tabs = [...document.querySelectorAll('.tabs button')];
+  let seen = false;
+  const play = () => { if (!calm) Promise.all(pair.map(v => v.readyState > 2 || new Promise(ok => v.addEventListener('canplay', ok, { once: true })))).then(() => { if (seen) pair.forEach(v => { v.currentTime = 0; v.play().catch(() => {}); }); }); };
+  const compare = b => {
+    const id = b.dataset.id;
+    tabs.forEach(t => t.setAttribute('aria-pressed', t === b));
+    pair.forEach((v, i) => { const y = 2025 + i; v.pause(); v.poster = `./assets/then-now/${id}-${y}.webp`; v.src = `./assets/then-now/${id}-${y}.mp4`; v.controls = calm; v.setAttribute('aria-label', `${b.textContent}, ${i ? 'December 2026' : 'October 2025'}`); if (!calm) { v.preload = 'auto'; v.load(); } });
+    const idea = b.dataset.idea; $('#then-idea').textContent = idea[0].toLowerCase() + idea.slice(1);
+    $('#then-film').hash = id; play();
+  };
+  tabs.forEach(b => b.addEventListener('click', () => compare(b)));
+  const watch = new IntersectionObserver(([e]) => {
+    if (e.isIntersecting === seen) return;
+    seen = e.isIntersecting;
+    if (!seen) pair.forEach(v => v.pause()); else if (!pair[0].getAttribute('src')) compare(tabs[0]); else play();
+  }, { rootMargin: '120px' });
+  watch.observe($('.pair'));
+
+  // the dots: a name on hover or focus
+  const dots = $('#growth-dots'), tip = $('#growth-tip');
+  const point = e => {
+    const a = e.target.closest?.('a'); tip.hidden = !a; if (!a) return;
+    tip.textContent = a.dataset.t;
+    const box = tip.parentElement.getBoundingClientRect(), d = a.getBoundingClientRect(), w = tip.offsetWidth;
+    tip.style.left = `${Math.max(0, Math.min(box.width - w, d.left - box.left + d.width / 2 - w / 2))}px`; tip.style.top = `${d.top - box.top - tip.offsetHeight - 8}px`;
+  };
+  ['pointerover', 'focusin'].forEach(e => dots.addEventListener(e, point));
+  ['pointerleave', 'focusout'].forEach(e => dots.addEventListener(e, () => { tip.hidden = true; }));
 
   // the live curve
   const canvas = $('#curve'), range = $('#curve-step'), say = $('#curve-say');
@@ -77,7 +107,7 @@
   };
   range.addEventListener('input', draw);
   const teaser = $('#teaser-curve');
-  const drawTeaser = () => { const [cx, w, h] = fitCanvas(teaser), p = w * .02; drawCurve(cx, hilbert(5), { x: p, y: p, w: w - 2 * p, h: h - 2 * p, width: w * .013 }); };
+  const drawTeaser = () => { const [cx, w, h] = fitCanvas(teaser), p = w * .02; drawCurve(cx, hilbert(5), { x: p, y: p, w: w - 2 * p, h: h - 2 * p, width: w * .013, light: true }); };
   const redraw = new ResizeObserver(() => { draw(); drawTeaser(); });
   redraw.observe(canvas); redraw.observe(teaser);
 }
