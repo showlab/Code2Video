@@ -33,6 +33,19 @@
   <a href="./awesome/README.md">✨ Awesome Code2Video</a>
 </p>
 
+## 🔥 Update
+**Any contributions are welcome!**
+
+- [x] `2026.12.28` We release [new films](https://showlab.github.io/Code2Video/#films) drawn entirely in code, a [comparison with our 2025 videos](https://showlab.github.io/Code2Video/#then-and-now), and [Awesome Code2Video](./awesome/README.md), a hand-picked list of papers, benchmarks and tools.
+- [x] `2026.08.23` Code2Video has reached 2000 stars!
+- [x] `2026.05.01` Code2Video has been accepted to [ICML 2026](https://icml.cc/)!
+- [x] `2025.11.06` We optimized `requirements.txt`, which resulted in an 80-90% reduction in installation time. Thanks to [daxiongshu](https://github.com/daxiongshu)!
+- [x] `2025.10.11` Due to issues on [ICONFINDER](https://www.iconfinder.com/account/applications), we’ve updated Code2Video auto-collected icons at [MMMC](https://huggingface.co/datasets/YanzheChen/MMMC/tree/main/assets) as a temporary alternative.
+- [x] `2025.10.06` We have updated the ground truth human-made videos and metadata for the [MMMC](https://huggingface.co/datasets/YanzheChen/MMMC) dataset.
+- [x] `2025.10.03` Thanks @_akhaliq for sharing our work on [Twitter](https://x.com/_akhaliq/status/1974189217304780863)!
+- [x] `2025.10.02` We release the [arXiv](https://arxiv.org/abs/2510.01174), [code](https://github.com/showlab/Code2Video) and [dataset](https://huggingface.co/datasets/YanzheChen/MMMC) .
+- [x] `2025.09.22` Code2Video has been accepted to the **Deep Learning for Code ([DL4C](https://dl4c.github.io/)) Workshop at NeurIPS 2025**.
+
 ## ⏳ Then and Now
 
 In October 2025, Code2Video was the first paper on arXiv to carry that name. Its agents turned a topic into a whole lesson by writing code. Here are their videos beside our new films, each pair on the same idea. [Compare all the lessons on the project page](https://showlab.github.io/Code2Video/#then-and-now).
@@ -47,7 +60,7 @@ In October 2025, Code2Video was the first paper on arXiv to carry that name. Its
   <tr><td colspan="2" align="center"><b>Large Language Models</b>: attention links one word to the others</td></tr>
 </table>
 
-The field has grown quickly since. Each dot is a paper or a benchmark in [our list](./awesome/README.md): 16 came before Code2Video and 62 after it. The list is our own selection, not a full count.
+The field has grown quickly since. Each dot is a paper or a benchmark in [our list](./awesome/README.md): 16 came before Code2Video and 62 after it.
 
 <p align="center">
   <picture>
@@ -75,7 +88,7 @@ Each film is a program that computes every frame, so shapes, formulas and timing
   </tr>
 </table>
 
-<sub>Made in December 2026 by Claude Opus 5.6, writing HTML Canvas and Three.js. The voice is [Kokoro](https://github.com/hexgrad/kokoro), an open speech model. These films are separate from the paper: they do not use its pipeline and are not part of its experiments.</sub>
+<sub>Made in December 2026 by Claude Opus 5.6, writing HTML Canvas and Three.js. The voice is [Kokoro](https://github.com/hexgrad/kokoro), an open speech model.</sub>
 
 ## 📄 From the Paper
 
@@ -204,22 +217,6 @@ https://github.com/user-attachments/assets/d906423f-734a-41c9-b102-b113ad3b3c25
   </tbody>
 </table>
 </p>
-
----
-
-## 🔥 Update
-**Any contributions are welcome!**
-
-- [x] `2026.12.28` We release [new films](https://showlab.github.io/Code2Video/#films) drawn entirely in code, a [comparison with our 2025 videos](https://showlab.github.io/Code2Video/#then-and-now), and [Awesome Code2Video](./awesome/README.md), a hand-picked list of papers, benchmarks and tools.
-- [x] `2026.08.23` Code2Video has reached 2000 stars!
-- [x] `2026.05.01` Code2Video has been accepted to [ICML 2026](https://icml.cc/)!
-- [x] `2025.11.06` We optimized `requirements.txt`, which resulted in an 80-90% reduction in installation time. Thanks to [daxiongshu](https://github.com/daxiongshu)!
-- [x] `2025.10.11` Due to issues on [ICONFINDER](https://www.iconfinder.com/account/applications), we’ve updated Code2Video auto-collected icons at [MMMC](https://huggingface.co/datasets/YanzheChen/MMMC/tree/main/assets) as a temporary alternative.
-- [x] `2025.10.06` We have updated the ground truth human-made videos and metadata for the [MMMC](https://huggingface.co/datasets/YanzheChen/MMMC) dataset.
-- [x] `2025.10.03` Thanks @_akhaliq for sharing our work on [Twitter](https://x.com/_akhaliq/status/1974189217304780863)!
-- [x] `2025.10.02` We release the [arXiv](https://arxiv.org/abs/2510.01174), [code](https://github.com/showlab/Code2Video) and [dataset](https://huggingface.co/datasets/YanzheChen/MMMC) .
-- [x] `2025.09.22` Code2Video has been accepted to the **Deep Learning for Code ([DL4C](https://dl4c.github.io/)) Workshop at NeurIPS 2025**.
-
 
 ---
 

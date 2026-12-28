@@ -149,11 +149,10 @@ def web_list(data):
             out.append(f'<div class="group" id="{anchor(g["name"])}">{head}<ul>')
             for i in g["items"]:
                 venue = f'<span class="tag">{e(i["venue"])}</span>' if i.get("venue") not in (None, "arXiv") else ""
-                ours = '<span class="tag own">our work</span>' if i["name"] in ("Code2Video", "MMMC", "Paper2Video") else ""
                 links = "".join(f'<a href="{e(u)}">{LABEL[k]}<span class="vh"> of {e(i["name"])}</span></a>' for k, u in i["links"].items())
                 out.append(
                     f'<li><div class="who"><h4><a href="{e(main_link(i))}">{e(i["name"])}</a></h4>'
-                    + (f'<p>{venue}{ours}{when(i)}</p>' if venue or ours or when(i) else "") + '</div><div class="what">'
+                    + (f'<p>{venue}{when(i)}</p>' if venue or when(i) else "") + '</div><div class="what">'
                     + (f'<p class="full">{e(i["title"])}</p>' if "title" in i else "")
                     + f'<p>{e(i["desc"])}</p></div><p class="links">{links}</p></li>')
             out.append("</ul></div>")

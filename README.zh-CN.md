@@ -29,6 +29,14 @@
   <a href="./awesome/README.md">✨ Awesome Code2Video 资源清单</a>
 </p>
 
+## 🔥 更新
+- [x] [2026.12.28] 发布[全部由代码画出的新影片](https://showlab.github.io/Code2Video/#films)、[与 2025 年视频的对比](https://showlab.github.io/Code2Video/#then-and-now)，以及精选资源清单 [Awesome Code2Video](./awesome/README.md)，收录相关论文、评测和工具。
+- [x] [2025.10.11] 近期收到关于 [ICONFINDER](https://www.iconfinder.com/account/applications) 注册问题的反馈，在 [MMMC](https://huggingface.co/datasets/YanzheChen/MMMC/tree/main/assets) 数据集中更新了 Code2Video 自动收集的 icon，作为临时替代方案。
+- [x] [2025.10.6] 在 Huggingface 上更新了 [MMMC](https://huggingface.co/datasets/YanzheChen/MMMC) 数据集。
+- [x] [2025.10.3] 感谢 @_akhaliq 在 [推特](https://x.com/_akhaliq/status/1974189217304780863)上分享我们的工作！
+- [x] [2025.10.2] 我们发布了 [ArXiv](https://arxiv.org/abs/2510.01174)、[代码](https://github.com/showlab/Code2Video)和[数据集](https://huggingface.co/datasets/YanzheChen/MMMC)。
+- [x] [2025.9.22] Code2Video 已被 **NeurIPS 2025 Workshop ([DL4C](https://dl4c.github.io/))** 接收。
+
 ## ⏳ 从当时到现在
 
 2025 年 10 月，Code2Video 成为 arXiv 上第一篇以此命名的论文：智能体通过写代码，把一个知识点变成一整节课。下面把当时的视频和我们的新影片放在一起，每一对讲的是同一个概念。[在项目主页对比全部主题](https://showlab.github.io/Code2Video/#then-and-now)。
@@ -43,7 +51,7 @@
   <tr><td colspan="2" align="center"><b>大语言模型</b>：注意力把一个词和其他词联系起来</td></tr>
 </table>
 
-此后这个方向发展很快。图中每个点是[我们的清单](./awesome/README.md)里的一篇论文或一项评测：Code2Video 之前有 16 项，之后有 62 项。清单由我们挑选，并非完整统计。
+此后这个方向发展很快。图中每个点是[我们的清单](./awesome/README.md)里的一篇论文或一项评测：Code2Video 之前有 16 项，之后有 62 项。
 
 <p align="center">
   <picture>
@@ -71,19 +79,9 @@
   </tr>
 </table>
 
-<sub>由 Claude Opus 5.6 于 2026 年 12 月编写 HTML Canvas 和 Three.js 代码制作，旁白使用开源语音模型 [Kokoro](https://github.com/hexgrad/kokoro)。这些影片独立于论文：没有使用论文的流程，也不属于论文的实验。</sub>
+<sub>由 Claude Opus 5.6 于 2026 年 12 月编写 HTML Canvas 和 Three.js 代码制作，旁白使用开源语音模型 [Kokoro](https://github.com/hexgrad/kokoro)。</sub>
 
 
-
----
-
-## 🔥 更新
-- [x] [2026.12.28] 发布[全部由代码画出的新影片](https://showlab.github.io/Code2Video/#films)、[与 2025 年视频的对比](https://showlab.github.io/Code2Video/#then-and-now)，以及精选资源清单 [Awesome Code2Video](./awesome/README.md)，收录相关论文、评测和工具。
-- [x] [2025.10.11] 近期收到关于 [ICONFINDER](https://www.iconfinder.com/account/applications) 注册问题的反馈，在 [MMMC](https://huggingface.co/datasets/YanzheChen/MMMC/tree/main/assets) 数据集中更新了 Code2Video 自动收集的 icon，作为临时替代方案。
-- [x] [2025.10.6] 在 Huggingface 上更新了 [MMMC](https://huggingface.co/datasets/YanzheChen/MMMC) 数据集。
-- [x] [2025.10.3] 感谢 @_akhaliq 在 [推特](https://x.com/_akhaliq/status/1974189217304780863)上分享我们的工作！
-- [x] [2025.10.2] 我们发布了 [ArXiv](https://arxiv.org/abs/2510.01174)、[代码](https://github.com/showlab/Code2Video)和[数据集](https://huggingface.co/datasets/YanzheChen/MMMC)。
-- [x] [2025.9.22] Code2Video 已被 **NeurIPS 2025 Workshop ([DL4C](https://dl4c.github.io/))** 接收。
 
 ---
 
