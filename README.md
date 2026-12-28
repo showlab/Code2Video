@@ -55,7 +55,7 @@ Six topics from our showcase, each told again as a short narrated film. Every fi
 
 ## 📄 From the Paper
 
-The videos below were made by the Code2Video agents, which write Manim.
+The demo video of the paper, and a comparison with two video generation models.
 
 https://github.com/user-attachments/assets/d906423f-734a-41c9-b102-b113ad3b3c25
 
