@@ -44,7 +44,7 @@
 - [x] `2025.10.06` We have updated the ground truth human-made videos and metadata for the [MMMC](https://huggingface.co/datasets/YanzheChen/MMMC) dataset.
 - [x] `2025.10.03` Thanks @_akhaliq for sharing our work on [Twitter](https://x.com/_akhaliq/status/1974189217304780863)!
 - [x] `2025.10.02` We release the [arXiv](https://arxiv.org/abs/2510.01174), [code](https://github.com/showlab/Code2Video) and [dataset](https://huggingface.co/datasets/YanzheChen/MMMC) .
-- [x] `2025.09.22` Code2Video has been accepted to the Deep Learning for Code (**[DL4C](https://dl4c.github.io/)**) Workshop at NeurIPS 2025.
+- [x] `2025.09.22` Code2Video has been accepted to the **[DL4C](https://dl4c.github.io/)** Workshop at NeurIPS 2025.
 
 ## ⏳ Then and Now
 
