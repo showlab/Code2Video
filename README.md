@@ -35,7 +35,7 @@
 
 ## 🔥 Update
 **Any contributions are welcome!**
-- [x] `2026.12.28` We release [**Awesome Code2Video**](./awesome/README.md), a hand-picked list of papers, benchmarks and tools!
+- [x] `2026.12.28` We are maintaining [**Awesome Code2Video**](./awesome/README.md), a hand-picked list of papers, benchmarks and tools!
 - [x] `2026.12.28` We release [new films](https://showlab.github.io/Code2Video/#films) drawn entirely in code, a [comparison with our 2025 videos](https://showlab.github.io/Code2Video/#then-and-now).
 - [x] `2026.08.23` Code2Video has reached 2000 stars!
 - [x] `2026.05.01` Code2Video has been accepted to **[ICML 2026](https://icml.cc/)**!
